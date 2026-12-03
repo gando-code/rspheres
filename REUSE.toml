@@ -1,0 +1,15 @@
+version = 1
+[[annotations]]
+path = ["rspheres/**", "tests/**", ".github/**", ".gitignore", "REUSE.toml", "CITATION.cff"]
+SPDX-FileCopyrightText = "2026 Mobility Moves, LLC"
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = ["README.md", "LICENSE.md", "CONTRIBUTING.md", "docs/**"]
+SPDX-FileCopyrightText = "2026 Mobility Moves, LLC"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = ["reports/**"]
+SPDX-FileCopyrightText = "2026 Mobility Moves, LLC"
+SPDX-License-Identifier = "CC-BY-4.0"

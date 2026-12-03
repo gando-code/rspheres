@@ -1,0 +1,325 @@
+{
+  "classification": "synthetic_research_only",
+  "date_utc": "2026-12-03",
+  "follow_up_benchmark": {
+    "arm_order": [
+      "optical",
+      "optical_plus_family",
+      "separated",
+      "separated_plus_family"
+    ],
+    "dataset_sha256": "f913744b2be8aa2f0468356c777876d5d4344154c9b6bd680991a0232454a310",
+    "deployment_days": {
+      "14": {
+        "attempted_followups_per_arm": 800,
+        "false_alerts": [
+          17,
+          16,
+          35,
+          24
+        ],
+        "impact_cases": 1100,
+        "paired_absolute_recall_gain_95_bootstrap": [
+          0.02181818181818182,
+          0.056363636363636366
+        ],
+        "relative_miss_reduction": 0.041749502982107355,
+        "synthetic_gate_met": false,
+        "true_alerts": [
+          94,
+          81,
+          155,
+          136
+        ]
+      },
+      "3": {
+        "attempted_followups_per_arm": 800,
+        "false_alerts": [
+          63,
+          49,
+          77,
+          57
+        ],
+        "impact_cases": 1100,
+        "paired_absolute_recall_gain_95_bootstrap": [
+          0.01818181818181818,
+          0.07181818181818182
+        ],
+        "relative_miss_reduction": 0.06756756756756757,
+        "synthetic_gate_met": false,
+        "true_alerts": [
+          360,
+          318,
+          475,
+          410
+        ]
+      },
+      "90": {
+        "attempted_followups_per_arm": 800,
+        "false_alerts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "impact_cases": 1100,
+        "paired_absolute_recall_gain_95_bootstrap": [
+          0,
+          0
+        ],
+        "relative_miss_reduction": 0.0,
+        "synthetic_gate_met": false,
+        "true_alerts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "limits": "Equal attempt budgets. False alerts compared, not matched by tuning. Bootstrap is conditional on this synthetic generator.",
+    "synthetic_cases": 4000
+  },
+  "literature": {
+    "status": "not_requested"
+  },
+  "python": "3.12.16",
+  "recovery_stress": {
+    "01": {
+      "design_range": [
+        0.0,
+        0.45
+      ],
+      "proposed_gate": "miss_reduction_at_equal_workload",
+      "samples": 1000,
+      "synthetic_pass_counts": {
+        "independent": 609,
+        "shared": 546
+      },
+      "threshold": 0.25,
+      "unit": "fraction"
+    },
+    "02": {
+      "design_range": [
+        0.55,
+        1.0
+      ],
+      "proposed_gate": "essential_water_after_second_disruption",
+      "samples": 1000,
+      "synthetic_pass_counts": {
+        "independent": 628,
+        "shared": 548
+      },
+      "threshold": 0.8,
+      "unit": "fraction of baseline"
+    },
+    "03": {
+      "design_range": [
+        0.0,
+        0.3
+      ],
+      "proposed_gate": "additional_comet_injection_recall",
+      "samples": 1000,
+      "synthetic_pass_counts": {
+        "independent": 954,
+        "shared": 917
+      },
+      "threshold": 0.1,
+      "unit": "fraction"
+    },
+    "04": {
+      "design_range": [
+        0.35,
+        0.95
+      ],
+      "proposed_gate": "harvest_seed_viability_after_paired_shock",
+      "samples": 1000,
+      "synthetic_pass_counts": {
+        "independent": 431,
+        "shared": 381
+      },
+      "threshold": 0.75,
+      "unit": "fraction of control"
+    },
+    "05": {
+      "design_range": [
+        0.4,
+        1.0
+      ],
+      "proposed_gate": "viable_replacement_seed_output",
+      "samples": 1000,
+      "synthetic_pass_counts": {
+        "independent": 408,
+        "shared": 340
+      },
+      "threshold": 0.8,
+      "unit": "fraction of target"
+    },
+    "06": {
+      "design_range": [
+        24,
+        120
+      ],
+      "proposed_gate": "independent_navigation_and_service_operation",
+      "samples": 1000,
+      "synthetic_pass_counts": {
+        "independent": 729,
+        "shared": 677
+      },
+      "threshold": 72,
+      "unit": "hours"
+    },
+    "07": {
+      "design_range": [
+        7,
+        45
+      ],
+      "proposed_gate": "independent_storage_and_water_service",
+      "samples": 1000,
+      "synthetic_pass_counts": {
+        "independent": 543,
+        "shared": 461
+      },
+      "threshold": 30,
+      "unit": "days"
+    },
+    "08": {
+      "design_range": [
+        0.5,
+        1.0
+      ],
+      "proposed_gate": "held_out_recovery_of_tidal_injections",
+      "samples": 1000,
+      "synthetic_pass_counts": {
+        "independent": 146,
+        "shared": 142
+      },
+      "threshold": 0.9,
+      "unit": "fraction at fixed false-alert budget"
+    },
+    "09": {
+      "design_range": [
+        7,
+        60
+      ],
+      "proposed_gate": "filtered_refuge_operation",
+      "samples": 1000,
+      "synthetic_pass_counts": {
+        "independent": 876,
+        "shared": 815
+      },
+      "threshold": 30,
+      "unit": "days"
+    },
+    "10": {
+      "design_range": [
+        0.2,
+        1.0
+      ],
+      "proposed_gate": "essential_services_restored_from_surviving_site",
+      "samples": 1000,
+      "synthetic_pass_counts": {
+        "independent": 52,
+        "shared": 56
+      },
+      "threshold": 0.9,
+      "unit": "fraction"
+    }
+  },
+  "reference_cases": {
+    "beam_j_m2_per_year": 263750.33056526753,
+    "dark_core_to_solar_tidal_scale_ratio": 1e-06,
+    "half_au_at_60_km_s_days": 14.428806973379631,
+    "impact_energy_j": 1.4137166941154068e+21,
+    "paired_damage_proxy": 1.0672804698428429,
+    "shell_mass_solar_at_one_au": 50653802.81331052,
+    "ten_percent_dust_screen_kg": 7.407618101601855e+18,
+    "white_dwarf_focused_contact_au": 0.00590161283865907
+  },
+  "samples_per_model": 1000,
+  "schema": 1,
+  "seed": 20261203,
+  "stress_seed": 20261203,
+  "threat_benchmarks": {
+    "01": {
+      "assumption": "Radial constant-speed path, with first detection at 0.2\u20130.8 AU.",
+      "mean": 14.57932309421864,
+      "median": 12.962785321287932,
+      "metric": "ballistic_transit_days",
+      "p05_design_quantile": 5.558822099757956,
+      "p95_design_quantile": 30.540918628404825
+    },
+    "02": {
+      "assumption": "Synthetic common encounter gate; this is not a population probability.",
+      "mean": 0.03457252032743121,
+      "median": 0.015064680284600503,
+      "metric": "independent_minus_correlated_union_fraction",
+      "p05_design_quantile": 0.0005172610705813734,
+      "p95_design_quantile": 0.12975799288276257
+    },
+    "03": {
+      "assumption": "Illustrative normalized phase map with matched initial conditions and arbitrary kicks.",
+      "mean": -0.043,
+      "median": 0.0,
+      "metric": "paired_only_minus_independent_crossing_indicator",
+      "p05_design_quantile": -1.0,
+      "p95_design_quantile": 0.0
+    },
+    "04": {
+      "assumption": "Linear exponential memory; both pulses contribute 0.6 of threshold; no chemistry.",
+      "mean": 0.7860689469452556,
+      "median": 0.7293199034057023,
+      "metric": "normalized_damage_after_second_pulse",
+      "p05_design_quantile": 0.6341570723809801,
+      "p95_design_quantile": 1.108387133482062
+    },
+    "05": {
+      "assumption": "Uniform absorbing screen of radius 1 AU with variable mass opacity.",
+      "mean": 1.3002491455144145e+19,
+      "median": 1.102710312772599e+19,
+      "metric": "dust_mass_kg",
+      "p05_design_quantile": 3.390295540260639e+18,
+      "p95_design_quantile": 3.0235550344208376e+19
+    },
+    "06": {
+      "assumption": "Prescribed two point masses, straight paths and worst aligned impulses in a plane.",
+      "mean": 736.1383027881112,
+      "median": 672.957031536901,
+      "metric": "max_component_kick_bound_m_s",
+      "p05_design_quantile": 374.8721702396895,
+      "p95_design_quantile": 1281.7123038129762
+    },
+    "07": {
+      "assumption": "Uniform Sun binding approximation and arbitrary energy deposition fraction.",
+      "mean": 2.0448006241846475,
+      "median": 1.5679719980400073,
+      "metric": "assumed_deposited_to_binding_energy_ratio",
+      "p05_design_quantile": 0.15354493266347863,
+      "p95_design_quantile": 5.473434695029603
+    },
+    "08": {
+      "assumption": "Uniform dark core mass in solar units and radius in AU; no ephemeris residuals.",
+      "mean": 6.8360322060850646e-06,
+      "median": 2.326809118983377e-06,
+      "metric": "core_to_solar_tidal_scale_ratio",
+      "p05_design_quantile": 2.2912671325271226e-07,
+      "p95_design_quantile": 3.119967663446185e-05
+    },
+    "09": {
+      "assumption": "Apparent luminosity 1e32 W, distance 1\u201330 pc, duty cycle 0.05\u20131; no dose model.",
+      "mean": 4754.165329183909,
+      "median": 524.1838532368849,
+      "metric": "annual_incident_fluence_j_m2",
+      "p05_design_quantile": 78.08350153899175,
+      "p95_design_quantile": 23159.928944297022
+    },
+    "10": {
+      "assumption": "Spherical compactness screen with radius 0.1\u201310 AU; no source population.",
+      "mean": 5.077066730755133e+38,
+      "median": 5.145791668210208e+38,
+      "metric": "spherical_compactness_one_mass_kg",
+      "p05_design_quantile": 5.8758074502164235e+37,
+      "p95_design_quantile": 9.65396351532836e+38
+    }
+  }
+}
