@@ -1,6 +1,6 @@
 {
   "classification": "synthetic_research_only",
-  "date_utc": "2026-12-08",
+  "date_utc": "2026-12-09",
   "follow_up_benchmark": {
     "arm_order": [
       "optical",
@@ -85,8 +85,8 @@
       "01": {
         "candidates": [],
         "query": "sunward near Earth object interstellar asteroid detection infrared",
-        "request": "https://api.crossref.org/works?query.bibliographic=sunward+near+Earth+object+interstellar+asteroid+detection+infrared&filter=from-pub-date%3A2026-11-08%2Cuntil-pub-date%3A2026-12-08&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
-        "response_sha256": "c90c6d2f6efe5fb4fe5e659b1303a878f595ead6d70787efda888b148f1cee89",
+        "request": "https://api.crossref.org/works?query.bibliographic=sunward+near+Earth+object+interstellar+asteroid+detection+infrared&filter=from-pub-date%3A2026-11-09%2Cuntil-pub-date%3A2026-12-09&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
+        "response_sha256": "67f23eb1179477e692ea1382246f9958bfb75586cad5b12376978bff5a82cb67",
         "status": "no_matches_under_query"
       },
       "02": {
@@ -105,29 +105,29 @@
           }
         ],
         "query": "comet tidal fragmentation fragment train correlated orbital breakup",
-        "request": "https://api.crossref.org/works?query.bibliographic=comet+tidal+fragmentation+fragment+train+correlated+orbital+breakup&filter=from-pub-date%3A2026-11-08%2Cuntil-pub-date%3A2026-12-08&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
-        "response_sha256": "94c471d6e490e8e7de419bba467b1ec89d413002c08f4d98046198f5e180d88a",
+        "request": "https://api.crossref.org/works?query.bibliographic=comet+tidal+fragmentation+fragment+train+correlated+orbital+breakup&filter=from-pub-date%3A2026-11-09%2Cuntil-pub-date%3A2026-12-09&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
+        "response_sha256": "d35681b96896e5cad1acb500c635edffee08c3ad8ae7e9d37920905a7f62f10f",
         "status": "review_candidates"
       },
       "03": {
         "candidates": [],
         "query": "stellar flyby Oort cloud comet injection passing stars galactic tide",
-        "request": "https://api.crossref.org/works?query.bibliographic=stellar+flyby+Oort+cloud+comet+injection+passing+stars+galactic+tide&filter=from-pub-date%3A2026-11-08%2Cuntil-pub-date%3A2026-12-08&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
-        "response_sha256": "4dd0777fda9f570ecb0f64ef5b3477c581a5f1ddc733c452fcce371d0da84683",
+        "request": "https://api.crossref.org/works?query.bibliographic=stellar+flyby+Oort+cloud+comet+injection+passing+stars+galactic+tide&filter=from-pub-date%3A2026-11-09%2Cuntil-pub-date%3A2026-12-09&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
+        "response_sha256": "f70e00e1eb0c6cdb96cd048ad96a87e6a55d5ac0ef4ed3039578e42c19520a33",
         "status": "no_matches_under_query"
       },
       "04": {
         "candidates": [],
         "query": "gamma ray burst supernova atmospheric ozone depletion recovery ionization",
-        "request": "https://api.crossref.org/works?query.bibliographic=gamma+ray+burst+supernova+atmospheric+ozone+depletion+recovery+ionization&filter=from-pub-date%3A2026-11-08%2Cuntil-pub-date%3A2026-12-08&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
-        "response_sha256": "7a4afa36cc8f5290dd8fd5f2b2525e5a6e66545d9530a8d0c97930928155df9c",
+        "request": "https://api.crossref.org/works?query.bibliographic=gamma+ray+burst+supernova+atmospheric+ozone+depletion+recovery+ionization&filter=from-pub-date%3A2026-11-09%2Cuntil-pub-date%3A2026-12-09&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
+        "response_sha256": "37d3045fd042c811c1ef964264daf86ef742789bcddf4aadfb3add8e65e5aa4d",
         "status": "no_matches_under_query"
       },
       "05": {
         "candidates": [],
         "query": "exozodiacal dust planetesimal collisions debris extinction",
-        "request": "https://api.crossref.org/works?query.bibliographic=exozodiacal+dust+planetesimal+collisions+debris+extinction&filter=from-pub-date%3A2026-11-08%2Cuntil-pub-date%3A2026-12-08&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
-        "response_sha256": "adbf7eceb26070079bdec10f178d474d939954bacf267916e61f74768f0f4549",
+        "request": "https://api.crossref.org/works?query.bibliographic=exozodiacal+dust+planetesimal+collisions+debris+extinction&filter=from-pub-date%3A2026-11-09%2Cuntil-pub-date%3A2026-12-09&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
+        "response_sha256": "4d8e1462d558d8377002f31790fcc59963e366209be71009791c84095649ce33",
         "status": "no_matches_under_query"
       },
       "06": {
@@ -146,22 +146,22 @@
           }
         ],
         "query": "free floating binary planet microlensing planet exchange dynamical scattering",
-        "request": "https://api.crossref.org/works?query.bibliographic=free+floating+binary+planet+microlensing+planet+exchange+dynamical+scattering&filter=from-pub-date%3A2026-11-08%2Cuntil-pub-date%3A2026-12-08&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
-        "response_sha256": "4aa1f7eb2c20b5fe0ab65a945e329dd6ba6c30aabec63c6e9ee09e7e0498be94",
+        "request": "https://api.crossref.org/works?query.bibliographic=free+floating+binary+planet+microlensing+planet+exchange+dynamical+scattering&filter=from-pub-date%3A2026-11-09%2Cuntil-pub-date%3A2026-12-09&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
+        "response_sha256": "efe3c9bf1a7e5c584d9764e8b723fac3672756a8e8ec1a99a06b814695991029",
         "status": "review_candidates"
       },
       "07": {
         "candidates": [],
         "query": "hypervelocity white dwarf main sequence stellar collision disruption",
-        "request": "https://api.crossref.org/works?query.bibliographic=hypervelocity+white+dwarf+main+sequence+stellar+collision+disruption&filter=from-pub-date%3A2026-11-08%2Cuntil-pub-date%3A2026-12-08&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
-        "response_sha256": "88564f199812871c2aad0d664f3bd7dd45ad3e7cbf33a264c0d8f28ea92e95c6",
+        "request": "https://api.crossref.org/works?query.bibliographic=hypervelocity+white+dwarf+main+sequence+stellar+collision+disruption&filter=from-pub-date%3A2026-11-09%2Cuntil-pub-date%3A2026-12-09&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
+        "response_sha256": "17036ee963d2d39a2da33201ba537b47efbace2c84615e8567dec445122f782e",
         "status": "no_matches_under_query"
       },
       "08": {
         "candidates": [],
         "query": "extended dark matter object astrometric microlensing planetary ephemerides",
-        "request": "https://api.crossref.org/works?query.bibliographic=extended+dark+matter+object+astrometric+microlensing+planetary+ephemerides&filter=from-pub-date%3A2026-11-08%2Cuntil-pub-date%3A2026-12-08&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
-        "response_sha256": "90801fc82416f783768fad004b1ddeab48c08c87d9b1d1c6ad03047650d2ecb4",
+        "request": "https://api.crossref.org/works?query.bibliographic=extended+dark+matter+object+astrometric+microlensing+planetary+ephemerides&filter=from-pub-date%3A2026-11-09%2Cuntil-pub-date%3A2026-12-09&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
+        "response_sha256": "27dc6ba2e76969537241d39c74b4a1fc2617cf092c156634cfb8b27841eb15d6",
         "status": "no_matches_under_query"
       },
       "09": {
@@ -192,23 +192,23 @@
           }
         ],
         "query": "ultraluminous X-ray binary precession beam hard X-ray accretion duty cycle",
-        "request": "https://api.crossref.org/works?query.bibliographic=ultraluminous+X-ray+binary+precession+beam+hard+X-ray+accretion+duty+cycle&filter=from-pub-date%3A2026-11-08%2Cuntil-pub-date%3A2026-12-08&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
-        "response_sha256": "9deae83b2bf4e4c5bad25b42cddeeac046a06678be686ce16171bf0c916b49db",
+        "request": "https://api.crossref.org/works?query.bibliographic=ultraluminous+X-ray+binary+precession+beam+hard+X-ray+accretion+duty+cycle&filter=from-pub-date%3A2026-11-09%2Cuntil-pub-date%3A2026-12-09&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
+        "response_sha256": "837359b964d61e4a859e36121997fd3671430817bc287f7f2909aa39472a46ba",
         "status": "review_candidates"
       },
       "10": {
         "candidates": [],
         "query": "ingoing null shell Vaidya trapped surface gravitational collapse",
-        "request": "https://api.crossref.org/works?query.bibliographic=ingoing+null+shell+Vaidya+trapped+surface+gravitational+collapse&filter=from-pub-date%3A2026-11-08%2Cuntil-pub-date%3A2026-12-08&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
-        "response_sha256": "6d8a22ad3d89acef8ae0ae6738870627819f99a90d36db61c1c07279875700f7",
+        "request": "https://api.crossref.org/works?query.bibliographic=ingoing+null+shell+Vaidya+trapped+surface+gravitational+collapse&filter=from-pub-date%3A2026-11-09%2Cuntil-pub-date%3A2026-12-09&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
+        "response_sha256": "a047cc39c1cd3f5c93acd32b259c7909c521a5dcb2c095d263472f6fa3197f3b",
         "status": "no_matches_under_query"
       }
     },
     "date_field": "publication date",
-    "from": "2026-11-08",
+    "from": "2026-11-09",
     "scope": "DOI metadata search and title screening; partial coverage. No occurrence estimates, literature verdicts or source-text ingestion.",
     "source": "Crossref REST API",
-    "through": "2026-12-08"
+    "through": "2026-12-09"
   },
   "python": "3.12.3",
   "recovery_stress": {
@@ -220,8 +220,8 @@
       "proposed_gate": "miss_reduction_at_equal_workload",
       "samples": 1000,
       "synthetic_pass_counts": {
-        "independent": 622,
-        "shared": 559
+        "independent": 640,
+        "shared": 567
       },
       "threshold": 0.25,
       "unit": "fraction"
@@ -234,8 +234,8 @@
       "proposed_gate": "essential_water_after_second_disruption",
       "samples": 1000,
       "synthetic_pass_counts": {
-        "independent": 639,
-        "shared": 573
+        "independent": 657,
+        "shared": 564
       },
       "threshold": 0.8,
       "unit": "fraction of baseline"
@@ -248,8 +248,8 @@
       "proposed_gate": "additional_comet_injection_recall",
       "samples": 1000,
       "synthetic_pass_counts": {
-        "independent": 955,
-        "shared": 900
+        "independent": 953,
+        "shared": 904
       },
       "threshold": 0.1,
       "unit": "fraction"
@@ -262,8 +262,8 @@
       "proposed_gate": "harvest_seed_viability_after_paired_shock",
       "samples": 1000,
       "synthetic_pass_counts": {
-        "independent": 391,
-        "shared": 332
+        "independent": 383,
+        "shared": 342
       },
       "threshold": 0.75,
       "unit": "fraction of control"
@@ -276,8 +276,8 @@
       "proposed_gate": "viable_replacement_seed_output",
       "samples": 1000,
       "synthetic_pass_counts": {
-        "independent": 422,
-        "shared": 354
+        "independent": 383,
+        "shared": 331
       },
       "threshold": 0.8,
       "unit": "fraction of target"
@@ -290,8 +290,8 @@
       "proposed_gate": "independent_navigation_and_service_operation",
       "samples": 1000,
       "synthetic_pass_counts": {
-        "independent": 768,
-        "shared": 684
+        "independent": 737,
+        "shared": 637
       },
       "threshold": 72,
       "unit": "hours"
@@ -304,8 +304,8 @@
       "proposed_gate": "independent_storage_and_water_service",
       "samples": 1000,
       "synthetic_pass_counts": {
-        "independent": 543,
-        "shared": 444
+        "independent": 527,
+        "shared": 477
       },
       "threshold": 30,
       "unit": "days"
@@ -318,8 +318,8 @@
       "proposed_gate": "held_out_recovery_of_tidal_injections",
       "samples": 1000,
       "synthetic_pass_counts": {
-        "independent": 169,
-        "shared": 164
+        "independent": 147,
+        "shared": 150
       },
       "threshold": 0.9,
       "unit": "fraction at fixed false-alert budget"
@@ -332,8 +332,8 @@
       "proposed_gate": "filtered_refuge_operation",
       "samples": 1000,
       "synthetic_pass_counts": {
-        "independent": 863,
-        "shared": 766
+        "independent": 861,
+        "shared": 779
       },
       "threshold": 30,
       "unit": "days"
@@ -346,8 +346,8 @@
       "proposed_gate": "essential_services_restored_from_surviving_site",
       "samples": 1000,
       "synthetic_pass_counts": {
-        "independent": 63,
-        "shared": 61
+        "independent": 59,
+        "shared": 65
       },
       "threshold": 0.9,
       "unit": "fraction"
@@ -366,27 +366,27 @@
   "samples_per_model": 1000,
   "schema": 1,
   "seed": 20261203,
-  "stress_seed": 21001161,
+  "stress_seed": 21001162,
   "threat_benchmarks": {
     "01": {
       "assumption": "Radial constant-speed path, with first detection at 0.2\u20130.8 AU.",
-      "mean": 14.902259409577068,
-      "median": 13.072310594160319,
+      "mean": 14.790277427875601,
+      "median": 13.112624766259602,
       "metric": "ballistic_transit_days",
-      "p05_design_quantile": 5.525890562100686,
-      "p95_design_quantile": 31.20849504034825
+      "p05_design_quantile": 5.330763346585321,
+      "p95_design_quantile": 29.32245339579303
     },
     "02": {
       "assumption": "Synthetic common encounter gate; this is not a population probability.",
-      "mean": 0.030955021156294595,
-      "median": 0.015670665174754857,
+      "mean": 0.03215472375782424,
+      "median": 0.01694979846663861,
       "metric": "independent_minus_correlated_union_fraction",
-      "p05_design_quantile": 0.00044720764326868813,
-      "p95_design_quantile": 0.12009705084367146
+      "p05_design_quantile": 0.00045209170692825547,
+      "p95_design_quantile": 0.11225097471720397
     },
     "03": {
       "assumption": "Illustrative normalized phase map with matched initial conditions and arbitrary kicks.",
-      "mean": -0.036,
+      "mean": -0.055,
       "median": 0.0,
       "metric": "paired_only_minus_independent_crossing_indicator",
       "p05_design_quantile": -1.0,
@@ -394,59 +394,59 @@
     },
     "04": {
       "assumption": "Linear exponential memory; both pulses contribute 0.6 of threshold; no chemistry.",
-      "mean": 0.792897615334604,
-      "median": 0.7349855972447478,
+      "mean": 0.7798009794893034,
+      "median": 0.7188505607255692,
       "metric": "normalized_damage_after_second_pulse",
-      "p05_design_quantile": 0.634683084731643,
-      "p95_design_quantile": 1.1330752064443352
+      "p05_design_quantile": 0.6340126192506315,
+      "p95_design_quantile": 1.1104955030381238
     },
     "05": {
       "assumption": "Uniform absorbing screen of radius 1 AU with variable mass opacity.",
-      "mean": 1.3081395176726739e+19,
-      "median": 1.1144854476356485e+19,
+      "mean": 1.2671852856073058e+19,
+      "median": 1.1018855030233723e+19,
       "metric": "dust_mass_kg",
-      "p05_design_quantile": 3.238742705460379e+18,
-      "p95_design_quantile": 3.03537456095735e+19
+      "p05_design_quantile": 3.4784433132310303e+18,
+      "p95_design_quantile": 2.9290268920699187e+19
     },
     "06": {
       "assumption": "Prescribed two point masses, straight paths and worst aligned impulses in a plane.",
-      "mean": 725.3372217672136,
-      "median": 660.6895299972196,
+      "mean": 715.9923250288058,
+      "median": 653.114873833938,
       "metric": "max_component_kick_bound_m_s",
-      "p05_design_quantile": 392.9860509624773,
-      "p95_design_quantile": 1287.5414040408166
+      "p05_design_quantile": 376.41316996244865,
+      "p95_design_quantile": 1280.2101499248993
     },
     "07": {
       "assumption": "Uniform Sun binding approximation and arbitrary energy deposition fraction.",
-      "mean": 2.027810632541494,
-      "median": 1.5244073380805714,
+      "mean": 1.992970508974347,
+      "median": 1.4730233687450118,
       "metric": "assumed_deposited_to_binding_energy_ratio",
-      "p05_design_quantile": 0.1713967613960109,
-      "p95_design_quantile": 5.605057032384163
+      "p05_design_quantile": 0.18289594816077104,
+      "p95_design_quantile": 5.564501467289072
     },
     "08": {
       "assumption": "Uniform dark core mass in solar units and radius in AU; no ephemeris residuals.",
-      "mean": 5.96787595513459e-06,
-      "median": 2.0136571428374984e-06,
+      "mean": 6.656482738049617e-06,
+      "median": 2.26843693277971e-06,
       "metric": "core_to_solar_tidal_scale_ratio",
-      "p05_design_quantile": 1.7374455596087184e-07,
-      "p95_design_quantile": 2.771971284147205e-05
+      "p05_design_quantile": 2.1960472804270788e-07,
+      "p95_design_quantile": 2.9832886309572882e-05
     },
     "09": {
       "assumption": "Apparent luminosity 1e32 W, distance 1\u201330 pc, duty cycle 0.05\u20131; no dose model.",
-      "mean": 4846.681512265047,
-      "median": 504.4494387798921,
+      "mean": 4082.5604836947214,
+      "median": 509.95666498676906,
       "metric": "annual_incident_fluence_j_m2",
-      "p05_design_quantile": 72.13457411570054,
-      "p95_design_quantile": 21303.2677675788
+      "p05_design_quantile": 67.92316334415182,
+      "p95_design_quantile": 16621.203974115724
     },
     "10": {
       "assumption": "Spherical compactness screen with radius 0.1\u201310 AU; no source population.",
-      "mean": 5.056769672557007e+38,
-      "median": 5.02841875401442e+38,
+      "mean": 5.196378871487562e+38,
+      "median": 5.198446482804352e+38,
       "metric": "spherical_compactness_one_mass_kg",
-      "p05_design_quantile": 6.3025132957758895e+37,
-      "p95_design_quantile": 9.538722008837908e+38
+      "p05_design_quantile": 7.0964472780740245e+37,
+      "p95_design_quantile": 9.61281724744168e+38
     }
   }
 }
