@@ -86,7 +86,7 @@
         "candidates": [],
         "query": "sunward near Earth object interstellar asteroid detection infrared",
         "request": "https://api.crossref.org/works?query.bibliographic=sunward+near+Earth+object+interstellar+asteroid+detection+infrared&filter=from-pub-date%3A2026-11-16%2Cuntil-pub-date%3A2026-12-16&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
-        "response_sha256": "7686ae221a626c23dba25e423f82b77e44ed953948974d5cb6fa4d8fdf4cede1",
+        "response_sha256": "ea2fd1d306c1e3448605e8c9bcd4a4cd5280a80adc706dde21ac9b3d18fe5d03",
         "status": "no_matches_under_query"
       },
       "02": {
@@ -106,115 +106,35 @@
         ],
         "query": "comet tidal fragmentation fragment train correlated orbital breakup",
         "request": "https://api.crossref.org/works?query.bibliographic=comet+tidal+fragmentation+fragment+train+correlated+orbital+breakup&filter=from-pub-date%3A2026-11-16%2Cuntil-pub-date%3A2026-12-16&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
-        "response_sha256": "3b661684e259cd7c0f3f28d9d6b2931e15903bde325c9b310f8848200e102d94",
+        "response_sha256": "e46dabd3f1f4b0c65e5222bdf698ad0095f828e1b18487b0ba03701aff509688",
         "status": "review_candidates"
       },
       "03": {
-        "candidates": [],
         "query": "stellar flyby Oort cloud comet injection passing stars galactic tide",
+        "reason": "HTTP 429",
         "request": "https://api.crossref.org/works?query.bibliographic=stellar+flyby+Oort+cloud+comet+injection+passing+stars+galactic+tide&filter=from-pub-date%3A2026-11-16%2Cuntil-pub-date%3A2026-12-16&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
-        "response_sha256": "b4efc674a2b1560b5d3ca730698e1ddf21aa685ba34e9eaba5f01f737ebe6a17",
-        "status": "no_matches_under_query"
+        "status": "source_unavailable"
       },
       "04": {
-        "candidates": [],
-        "query": "gamma ray burst supernova atmospheric ozone depletion recovery ionization",
-        "request": "https://api.crossref.org/works?query.bibliographic=gamma+ray+burst+supernova+atmospheric+ozone+depletion+recovery+ionization&filter=from-pub-date%3A2026-11-16%2Cuntil-pub-date%3A2026-12-16&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
-        "response_sha256": "04aa1b9189a607679c2ac41fae6fc2a0fc9aad0a17ab0d33145bf827aeedc66e",
-        "status": "no_matches_under_query"
+        "status": "skipped_after_rate_limit"
       },
       "05": {
-        "candidates": [],
-        "query": "exozodiacal dust planetesimal collisions debris extinction",
-        "request": "https://api.crossref.org/works?query.bibliographic=exozodiacal+dust+planetesimal+collisions+debris+extinction&filter=from-pub-date%3A2026-11-16%2Cuntil-pub-date%3A2026-12-16&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
-        "response_sha256": "e4cf9bfb9943cd4f08cd5dbb1e57de4ec00967e2369e08f510c99422b901eafd",
-        "status": "no_matches_under_query"
+        "status": "skipped_after_rate_limit"
       },
       "06": {
-        "candidates": [
-          {
-            "doi": "10.1051/0004-6361/202663028",
-            "published_date_parts": [
-              [
-                2026,
-                12,
-                8
-              ]
-            ],
-            "title": "Limits on a host star to the Saturn-mass free-floating planet candidate KMT-2024-BLG-0792/OGLE-2024-BLG-0516",
-            "type": "journal-article"
-          }
-        ],
-        "query": "free floating binary planet microlensing planet exchange dynamical scattering",
-        "request": "https://api.crossref.org/works?query.bibliographic=free+floating+binary+planet+microlensing+planet+exchange+dynamical+scattering&filter=from-pub-date%3A2026-11-16%2Cuntil-pub-date%3A2026-12-16&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
-        "response_sha256": "1c6bc8d1953eef95d28998914ddfca5a985cb6d9fca16cfcaae353023fa1e364",
-        "status": "review_candidates"
+        "status": "skipped_after_rate_limit"
       },
       "07": {
-        "candidates": [],
-        "query": "hypervelocity white dwarf main sequence stellar collision disruption",
-        "request": "https://api.crossref.org/works?query.bibliographic=hypervelocity+white+dwarf+main+sequence+stellar+collision+disruption&filter=from-pub-date%3A2026-11-16%2Cuntil-pub-date%3A2026-12-16&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
-        "response_sha256": "9d753dcfa1f96c4a34e366480487cfc2c77b1710156c4d215e032de80c50f8af",
-        "status": "no_matches_under_query"
+        "status": "skipped_after_rate_limit"
       },
       "08": {
-        "candidates": [
-          {
-            "doi": "10.22323/1.540.0070",
-            "published_date_parts": [
-              [
-                2026,
-                12,
-                12
-              ]
-            ],
-            "title": "Polarimetric Microlensing as a Probe of Axion Dark Matter",
-            "type": "proceedings-article"
-          }
-        ],
-        "query": "extended dark matter object astrometric microlensing planetary ephemerides",
-        "request": "https://api.crossref.org/works?query.bibliographic=extended+dark+matter+object+astrometric+microlensing+planetary+ephemerides&filter=from-pub-date%3A2026-11-16%2Cuntil-pub-date%3A2026-12-16&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
-        "response_sha256": "9d185db78fdeaf4a27aea18ee19d7a7dfe27f18efeb6e49cfecce68561703bb0",
-        "status": "review_candidates"
+        "status": "skipped_after_rate_limit"
       },
       "09": {
-        "candidates": [
-          {
-            "doi": "10.1093/mnras/stag2364",
-            "published_date_parts": [
-              [
-                2026,
-                12,
-                9
-              ]
-            ],
-            "title": "A Detailed Spectral Study of the Black Hole X-ray Binary Candidate EP J182730.0-095633 with EP and NICER: The Additional Soft Component and Accretion Geometry",
-            "type": "journal-article"
-          },
-          {
-            "doi": "10.54361/ajmas.261142",
-            "published_date_parts": [
-              [
-                2026,
-                11,
-                19
-              ]
-            ],
-            "title": "Quality Control (Field Congruence and Beam Perpendicularity Tests) For Diagnostic X-Ray Machines in Misurata City",
-            "type": "journal-article"
-          }
-        ],
-        "query": "ultraluminous X-ray binary precession beam hard X-ray accretion duty cycle",
-        "request": "https://api.crossref.org/works?query.bibliographic=ultraluminous+X-ray+binary+precession+beam+hard+X-ray+accretion+duty+cycle&filter=from-pub-date%3A2026-11-16%2Cuntil-pub-date%3A2026-12-16&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
-        "response_sha256": "2b4e40b44dd308cd9d8183305c99398c433fa1d124da9c1e5e0da71579f0ce48",
-        "status": "review_candidates"
+        "status": "skipped_after_rate_limit"
       },
       "10": {
-        "candidates": [],
-        "query": "ingoing null shell Vaidya trapped surface gravitational collapse",
-        "request": "https://api.crossref.org/works?query.bibliographic=ingoing+null+shell+Vaidya+trapped+surface+gravitational+collapse&filter=from-pub-date%3A2026-11-16%2Cuntil-pub-date%3A2026-12-16&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
-        "response_sha256": "cb07ff7ad2dc8b36d5ff897391d8b55c0fc4fa71bbc46c78a757ed80594d71c1",
-        "status": "no_matches_under_query"
+        "status": "skipped_after_rate_limit"
       }
     },
     "date_field": "publication date",
