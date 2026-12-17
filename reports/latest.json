@@ -1,6 +1,6 @@
 {
   "classification": "synthetic_research_only",
-  "date_utc": "2026-12-16",
+  "date_utc": "2026-12-17",
   "follow_up_benchmark": {
     "arm_order": [
       "optical",
@@ -85,8 +85,8 @@
       "01": {
         "candidates": [],
         "query": "sunward near Earth object interstellar asteroid detection infrared",
-        "request": "https://api.crossref.org/works?query.bibliographic=sunward+near+Earth+object+interstellar+asteroid+detection+infrared&filter=from-pub-date%3A2026-11-16%2Cuntil-pub-date%3A2026-12-16&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
-        "response_sha256": "ea2fd1d306c1e3448605e8c9bcd4a4cd5280a80adc706dde21ac9b3d18fe5d03",
+        "request": "https://api.crossref.org/works?query.bibliographic=sunward+near+Earth+object+interstellar+asteroid+detection+infrared&filter=from-pub-date%3A2026-11-17%2Cuntil-pub-date%3A2026-12-17&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
+        "response_sha256": "98b2146c502a98569391bd53bf91c67821f9d22491f8b71a1f2445167684d8a5",
         "status": "no_matches_under_query"
       },
       "02": {
@@ -105,18 +105,22 @@
           }
         ],
         "query": "comet tidal fragmentation fragment train correlated orbital breakup",
-        "request": "https://api.crossref.org/works?query.bibliographic=comet+tidal+fragmentation+fragment+train+correlated+orbital+breakup&filter=from-pub-date%3A2026-11-16%2Cuntil-pub-date%3A2026-12-16&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
-        "response_sha256": "e46dabd3f1f4b0c65e5222bdf698ad0095f828e1b18487b0ba03701aff509688",
+        "request": "https://api.crossref.org/works?query.bibliographic=comet+tidal+fragmentation+fragment+train+correlated+orbital+breakup&filter=from-pub-date%3A2026-11-17%2Cuntil-pub-date%3A2026-12-17&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
+        "response_sha256": "8d8f386b8a3d726c2025a4891be7f6fbeab9783176b947bde9f577ff8aa3b358",
         "status": "review_candidates"
       },
       "03": {
+        "candidates": [],
         "query": "stellar flyby Oort cloud comet injection passing stars galactic tide",
-        "reason": "HTTP 429",
-        "request": "https://api.crossref.org/works?query.bibliographic=stellar+flyby+Oort+cloud+comet+injection+passing+stars+galactic+tide&filter=from-pub-date%3A2026-11-16%2Cuntil-pub-date%3A2026-12-16&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
-        "status": "source_unavailable"
+        "request": "https://api.crossref.org/works?query.bibliographic=stellar+flyby+Oort+cloud+comet+injection+passing+stars+galactic+tide&filter=from-pub-date%3A2026-11-17%2Cuntil-pub-date%3A2026-12-17&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
+        "response_sha256": "c1d234ca1afb5d49a0c60dea6ee59ca251bc8dff4fc0253e7a51806fb9f97b25",
+        "status": "no_matches_under_query"
       },
       "04": {
-        "status": "skipped_after_rate_limit"
+        "query": "gamma ray burst supernova atmospheric ozone depletion recovery ionization",
+        "reason": "HTTP 429",
+        "request": "https://api.crossref.org/works?query.bibliographic=gamma+ray+burst+supernova+atmospheric+ozone+depletion+recovery+ionization&filter=from-pub-date%3A2026-11-17%2Cuntil-pub-date%3A2026-12-17&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
+        "status": "source_unavailable"
       },
       "05": {
         "status": "skipped_after_rate_limit"
@@ -138,10 +142,10 @@
       }
     },
     "date_field": "publication date",
-    "from": "2026-11-16",
+    "from": "2026-11-17",
     "scope": "DOI metadata search and title screening; partial coverage. No occurrence estimates, literature verdicts or source-text ingestion.",
     "source": "Crossref REST API",
-    "through": "2026-12-16"
+    "through": "2026-12-17"
   },
   "python": "3.12.3",
   "recovery_stress": {
@@ -153,8 +157,8 @@
       "proposed_gate": "miss_reduction_at_equal_workload",
       "samples": 1000,
       "synthetic_pass_counts": {
-        "independent": 607,
-        "shared": 534
+        "independent": 650,
+        "shared": 542
       },
       "threshold": 0.25,
       "unit": "fraction"
@@ -167,8 +171,8 @@
       "proposed_gate": "essential_water_after_second_disruption",
       "samples": 1000,
       "synthetic_pass_counts": {
-        "independent": 612,
-        "shared": 530
+        "independent": 645,
+        "shared": 551
       },
       "threshold": 0.8,
       "unit": "fraction of baseline"
@@ -181,8 +185,8 @@
       "proposed_gate": "additional_comet_injection_recall",
       "samples": 1000,
       "synthetic_pass_counts": {
-        "independent": 953,
-        "shared": 897
+        "independent": 946,
+        "shared": 914
       },
       "threshold": 0.1,
       "unit": "fraction"
@@ -195,8 +199,8 @@
       "proposed_gate": "harvest_seed_viability_after_paired_shock",
       "samples": 1000,
       "synthetic_pass_counts": {
-        "independent": 358,
-        "shared": 322
+        "independent": 383,
+        "shared": 341
       },
       "threshold": 0.75,
       "unit": "fraction of control"
@@ -209,8 +213,8 @@
       "proposed_gate": "viable_replacement_seed_output",
       "samples": 1000,
       "synthetic_pass_counts": {
-        "independent": 402,
-        "shared": 356
+        "independent": 390,
+        "shared": 343
       },
       "threshold": 0.8,
       "unit": "fraction of target"
@@ -223,8 +227,8 @@
       "proposed_gate": "independent_navigation_and_service_operation",
       "samples": 1000,
       "synthetic_pass_counts": {
-        "independent": 742,
-        "shared": 655
+        "independent": 743,
+        "shared": 649
       },
       "threshold": 72,
       "unit": "hours"
@@ -237,8 +241,8 @@
       "proposed_gate": "independent_storage_and_water_service",
       "samples": 1000,
       "synthetic_pass_counts": {
-        "independent": 537,
-        "shared": 467
+        "independent": 489,
+        "shared": 433
       },
       "threshold": 30,
       "unit": "days"
@@ -251,8 +255,8 @@
       "proposed_gate": "held_out_recovery_of_tidal_injections",
       "samples": 1000,
       "synthetic_pass_counts": {
-        "independent": 145,
-        "shared": 125
+        "independent": 156,
+        "shared": 132
       },
       "threshold": 0.9,
       "unit": "fraction at fixed false-alert budget"
@@ -265,8 +269,8 @@
       "proposed_gate": "filtered_refuge_operation",
       "samples": 1000,
       "synthetic_pass_counts": {
-        "independent": 844,
-        "shared": 796
+        "independent": 822,
+        "shared": 761
       },
       "threshold": 30,
       "unit": "days"
@@ -279,8 +283,8 @@
       "proposed_gate": "essential_services_restored_from_surviving_site",
       "samples": 1000,
       "synthetic_pass_counts": {
-        "independent": 74,
-        "shared": 70
+        "independent": 63,
+        "shared": 68
       },
       "threshold": 0.9,
       "unit": "fraction"
@@ -299,27 +303,27 @@
   "samples_per_model": 1000,
   "schema": 1,
   "seed": 20261203,
-  "stress_seed": 21001169,
+  "stress_seed": 21001170,
   "threat_benchmarks": {
     "01": {
       "assumption": "Radial constant-speed path, with first detection at 0.2\u20130.8 AU.",
-      "mean": 14.873169471222996,
-      "median": 13.358319918217923,
+      "mean": 15.065127874471388,
+      "median": 13.40011940585454,
       "metric": "ballistic_transit_days",
-      "p05_design_quantile": 5.317553383618757,
-      "p95_design_quantile": 29.675392456742735
+      "p05_design_quantile": 5.656624392686902,
+      "p95_design_quantile": 29.70528689582576
     },
     "02": {
       "assumption": "Synthetic common encounter gate; this is not a population probability.",
-      "mean": 0.03774413439250794,
-      "median": 0.020737290197239733,
+      "mean": 0.035524507670725465,
+      "median": 0.018298341734386298,
       "metric": "independent_minus_correlated_union_fraction",
-      "p05_design_quantile": 0.0006200163785508622,
-      "p95_design_quantile": 0.13228445880722878
+      "p05_design_quantile": 0.0005417688041415535,
+      "p95_design_quantile": 0.12666931330899484
     },
     "03": {
       "assumption": "Illustrative normalized phase map with matched initial conditions and arbitrary kicks.",
-      "mean": -0.054,
+      "mean": -0.066,
       "median": 0.0,
       "metric": "paired_only_minus_independent_crossing_indicator",
       "p05_design_quantile": -1.0,
@@ -327,59 +331,59 @@
     },
     "04": {
       "assumption": "Linear exponential memory; both pulses contribute 0.6 of threshold; no chemistry.",
-      "mean": 0.7936157239926565,
-      "median": 0.7404702357231774,
+      "mean": 0.7840969808413499,
+      "median": 0.7260242632314039,
       "metric": "normalized_damage_after_second_pulse",
-      "p05_design_quantile": 0.6360937148490324,
-      "p95_design_quantile": 1.107650311920042
+      "p05_design_quantile": 0.6338030727570424,
+      "p95_design_quantile": 1.099018449251841
     },
     "05": {
       "assumption": "Uniform absorbing screen of radius 1 AU with variable mass opacity.",
-      "mean": 1.267391375875791e+19,
-      "median": 1.056863673915641e+19,
+      "mean": 1.2886581549303734e+19,
+      "median": 1.1086520058204017e+19,
       "metric": "dust_mass_kg",
-      "p05_design_quantile": 3.526637557826752e+18,
-      "p95_design_quantile": 2.952152632353755e+19
+      "p05_design_quantile": 3.31000604623275e+18,
+      "p95_design_quantile": 2.997355648209661e+19
     },
     "06": {
       "assumption": "Prescribed two point masses, straight paths and worst aligned impulses in a plane.",
-      "mean": 715.3828069079187,
-      "median": 651.4497133712161,
+      "mean": 763.9315327254908,
+      "median": 694.1267438382538,
       "metric": "max_component_kick_bound_m_s",
-      "p05_design_quantile": 389.5476584834874,
-      "p95_design_quantile": 1225.0581996260262
+      "p05_design_quantile": 393.3381680276666,
+      "p95_design_quantile": 1362.7958471606826
     },
     "07": {
       "assumption": "Uniform Sun binding approximation and arbitrary energy deposition fraction.",
-      "mean": 2.038187680832875,
-      "median": 1.4776111860183838,
+      "mean": 2.069580754808486,
+      "median": 1.5657865610415198,
       "metric": "assumed_deposited_to_binding_energy_ratio",
-      "p05_design_quantile": 0.13598205452822454,
-      "p95_design_quantile": 6.084960910820536
+      "p05_design_quantile": 0.16022317308888467,
+      "p95_design_quantile": 5.849505100815063
     },
     "08": {
       "assumption": "Uniform dark core mass in solar units and radius in AU; no ephemeris residuals.",
-      "mean": 6.355335147395207e-06,
-      "median": 2.2822705381428722e-06,
+      "mean": 5.958088638346112e-06,
+      "median": 2.2464568579406954e-06,
       "metric": "core_to_solar_tidal_scale_ratio",
-      "p05_design_quantile": 2.1845237048665706e-07,
-      "p95_design_quantile": 2.95965776852399e-05
+      "p05_design_quantile": 2.5622729330420165e-07,
+      "p95_design_quantile": 2.5034678416446445e-05
     },
     "09": {
       "assumption": "Apparent luminosity 1e32 W, distance 1\u201330 pc, duty cycle 0.05\u20131; no dose model.",
-      "mean": 5413.54101152632,
-      "median": 491.9015507794471,
+      "mean": 4983.131597704291,
+      "median": 517.0214175530052,
       "metric": "annual_incident_fluence_j_m2",
-      "p05_design_quantile": 72.69763218705803,
-      "p95_design_quantile": 31945.211916977685
+      "p05_design_quantile": 63.64223728709549,
+      "p95_design_quantile": 23535.206682159733
     },
     "10": {
       "assumption": "Spherical compactness screen with radius 0.1\u201310 AU; no source population.",
-      "mean": 5.078674062380953e+38,
-      "median": 4.9781727973296956e+38,
+      "mean": 5.122442728354774e+38,
+      "median": 5.2243152779260034e+38,
       "metric": "spherical_compactness_one_mass_kg",
-      "p05_design_quantile": 6.300329081415951e+37,
-      "p95_design_quantile": 9.530531988755232e+38
+      "p05_design_quantile": 6.369976399352577e+37,
+      "p95_design_quantile": 9.58455758214561e+38
     }
   }
 }
