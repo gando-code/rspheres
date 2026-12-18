@@ -86,147 +86,38 @@
         "candidates": [],
         "query": "sunward near Earth object interstellar asteroid detection infrared",
         "request": "https://api.crossref.org/works?query.bibliographic=sunward+near+Earth+object+interstellar+asteroid+detection+infrared&filter=from-pub-date%3A2026-11-18%2Cuntil-pub-date%3A2026-12-18&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
-        "response_sha256": "45d1ab0d821af702c8c61dbe41f983ce9cdf90bd3db591152c6dae679b30a213",
+        "response_sha256": "9be64f6ada31a58bee35cb3770ef17160be5e1137300f4f4509b54fc7f6e7f17",
         "status": "no_matches_under_query"
       },
       "02": {
-        "candidates": [
-          {
-            "doi": "10.3847/1538-3881/aeb7db",
-            "published_date_parts": [
-              [
-                2026,
-                11,
-                25
-              ]
-            ],
-            "title": "Partial Fragmentation of Comet C/2025 K1 (ATLAS)",
-            "type": "journal-article"
-          }
-        ],
         "query": "comet tidal fragmentation fragment train correlated orbital breakup",
+        "reason": "HTTP 429",
         "request": "https://api.crossref.org/works?query.bibliographic=comet+tidal+fragmentation+fragment+train+correlated+orbital+breakup&filter=from-pub-date%3A2026-11-18%2Cuntil-pub-date%3A2026-12-18&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
-        "response_sha256": "e04f1c34382181e53dd4a265001b2d328d26c0c92a59392bf1aaee0bd276e2b8",
-        "status": "review_candidates"
+        "status": "source_unavailable"
       },
       "03": {
-        "candidates": [],
-        "query": "stellar flyby Oort cloud comet injection passing stars galactic tide",
-        "request": "https://api.crossref.org/works?query.bibliographic=stellar+flyby+Oort+cloud+comet+injection+passing+stars+galactic+tide&filter=from-pub-date%3A2026-11-18%2Cuntil-pub-date%3A2026-12-18&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
-        "response_sha256": "477d7143a37f029d35667919038ab10386da0857a7e6e31e4c422f68c8d72156",
-        "status": "no_matches_under_query"
+        "status": "skipped_after_rate_limit"
       },
       "04": {
-        "candidates": [],
-        "query": "gamma ray burst supernova atmospheric ozone depletion recovery ionization",
-        "request": "https://api.crossref.org/works?query.bibliographic=gamma+ray+burst+supernova+atmospheric+ozone+depletion+recovery+ionization&filter=from-pub-date%3A2026-11-18%2Cuntil-pub-date%3A2026-12-18&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
-        "response_sha256": "b852b203fb5419b6e3bce72d583ab051965b268bd34afe6f3c2cf32c655c4ad5",
-        "status": "no_matches_under_query"
+        "status": "skipped_after_rate_limit"
       },
       "05": {
-        "candidates": [],
-        "query": "exozodiacal dust planetesimal collisions debris extinction",
-        "request": "https://api.crossref.org/works?query.bibliographic=exozodiacal+dust+planetesimal+collisions+debris+extinction&filter=from-pub-date%3A2026-11-18%2Cuntil-pub-date%3A2026-12-18&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
-        "response_sha256": "175accd1cdf5bcd21237187f9a104e183376ee009029e0d1e7af6241d8c95dd9",
-        "status": "no_matches_under_query"
+        "status": "skipped_after_rate_limit"
       },
       "06": {
-        "candidates": [
-          {
-            "doi": "10.1051/0004-6361/202663028",
-            "published_date_parts": [
-              [
-                2026,
-                12,
-                8
-              ]
-            ],
-            "title": "Limits on a host star to the Saturn-mass free-floating planet candidate KMT-2024-BLG-0792/OGLE-2024-BLG-0516",
-            "type": "journal-article"
-          }
-        ],
-        "query": "free floating binary planet microlensing planet exchange dynamical scattering",
-        "request": "https://api.crossref.org/works?query.bibliographic=free+floating+binary+planet+microlensing+planet+exchange+dynamical+scattering&filter=from-pub-date%3A2026-11-18%2Cuntil-pub-date%3A2026-12-18&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
-        "response_sha256": "3b10c970916c891e58ab8618a20151242994cc5bd3b7343cb0e95c79b46f71f4",
-        "status": "review_candidates"
+        "status": "skipped_after_rate_limit"
       },
       "07": {
-        "candidates": [],
-        "query": "hypervelocity white dwarf main sequence stellar collision disruption",
-        "request": "https://api.crossref.org/works?query.bibliographic=hypervelocity+white+dwarf+main+sequence+stellar+collision+disruption&filter=from-pub-date%3A2026-11-18%2Cuntil-pub-date%3A2026-12-18&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
-        "response_sha256": "e9e4a85a772b60b22e58eb7ee778813bfe3b39ba0fdd439744f8047c526efe34",
-        "status": "no_matches_under_query"
+        "status": "skipped_after_rate_limit"
       },
       "08": {
-        "candidates": [
-          {
-            "doi": "10.22323/1.540.0070",
-            "published_date_parts": [
-              [
-                2026,
-                12,
-                12
-              ]
-            ],
-            "title": "Polarimetric Microlensing as a Probe of Axion Dark Matter",
-            "type": "proceedings-article"
-          }
-        ],
-        "query": "extended dark matter object astrometric microlensing planetary ephemerides",
-        "request": "https://api.crossref.org/works?query.bibliographic=extended+dark+matter+object+astrometric+microlensing+planetary+ephemerides&filter=from-pub-date%3A2026-11-18%2Cuntil-pub-date%3A2026-12-18&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
-        "response_sha256": "59d106af3ec2ec4f497a2405c4c0ea98b713d12fc478bf12ded6cf32cb5f23a7",
-        "status": "review_candidates"
+        "status": "skipped_after_rate_limit"
       },
       "09": {
-        "candidates": [
-          {
-            "doi": "10.1093/mnras/stag2364",
-            "published_date_parts": [
-              [
-                2026,
-                12,
-                9
-              ]
-            ],
-            "title": "A Detailed Spectral Study of the Black Hole X-ray Binary Candidate EP J182730.0-095633 with EP and NICER: The Additional Soft Component and Accretion Geometry",
-            "type": "journal-article"
-          },
-          {
-            "doi": "10.2514/1.a36341",
-            "published_date_parts": [
-              [
-                2026,
-                12,
-                3
-              ]
-            ],
-            "title": "On-Orbit Heading Estimation of Space Objects with Binary X-Ray Sensing",
-            "type": "journal-article"
-          },
-          {
-            "doi": "10.54361/ajmas.261142",
-            "published_date_parts": [
-              [
-                2026,
-                11,
-                19
-              ]
-            ],
-            "title": "Quality Control (Field Congruence and Beam Perpendicularity Tests) For Diagnostic X-Ray Machines in Misurata City",
-            "type": "journal-article"
-          }
-        ],
-        "query": "ultraluminous X-ray binary precession beam hard X-ray accretion duty cycle",
-        "request": "https://api.crossref.org/works?query.bibliographic=ultraluminous+X-ray+binary+precession+beam+hard+X-ray+accretion+duty+cycle&filter=from-pub-date%3A2026-11-18%2Cuntil-pub-date%3A2026-12-18&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
-        "response_sha256": "99c108cb074da2bf84f43be35410308139b598b3b27f765141a323a5bc9f71c3",
-        "status": "review_candidates"
+        "status": "skipped_after_rate_limit"
       },
       "10": {
-        "candidates": [],
-        "query": "ingoing null shell Vaidya trapped surface gravitational collapse",
-        "request": "https://api.crossref.org/works?query.bibliographic=ingoing+null+shell+Vaidya+trapped+surface+gravitational+collapse&filter=from-pub-date%3A2026-11-18%2Cuntil-pub-date%3A2026-12-18&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
-        "response_sha256": "09b0d4436911acf6a50da67ac0fab565cfab5b5f93e7cf5f55e7da9bcc4eb16c",
-        "status": "no_matches_under_query"
+        "status": "skipped_after_rate_limit"
       }
     },
     "date_field": "publication date",
