@@ -26,6 +26,6 @@ Python 3.11+ and the standard library are sufficient. The offline run uses no ex
 | [08 · Outreach kit](docs/08-outreach.md) | Drafts for observatory, university, genebank and sponsor |
 | [Contribution guide](CONTRIBUTING.md) | Reproduction, data rights and contributor provenance |
 
-Scheduled GitHub Actions target **16:23 UTC daily**, approximately **8:23 a.m. Pacific standard time / 9:23 a.m. daylight time**. The job runs all models and the metadata watch, then updates `reports/latest.json`. The exact same replay seed remains fixed for comparison; the dated stress inputs vary separately. The project is a research prototype with no authority to issue public impact alerts.
+Scheduled GitHub Actions target **16:23 UTC daily**, approximately **8:23 a.m. Pacific standard time / 9:23 a.m. daylight time**. The job runs all models and the metadata watch, then updates `reports/latest.json` and the [editorial queue](docs/07-research.md#github-actions-editorial-review). The exact same replay seed remains fixed for comparison; the dated stress inputs vary separately. The project is a research prototype with no authority to issue public impact alerts.
 
 [Licenses](LICENSE.md) · [Citation metadata](CITATION.cff)

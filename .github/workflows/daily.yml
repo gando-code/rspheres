@@ -3,6 +3,10 @@ on:
   schedule:
     - cron: '23 16 * * *'
   workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/daily.yml
+      - rspheres/editorial.py
 
 permissions:
   contents: read
@@ -28,13 +32,36 @@ jobs:
           python3 -m unittest discover -s tests -v
           stamp="$(date -u +%F)"
           python3 -m rspheres --date "$stamp" --research --vary-stress-by-date --output reports/latest.json
-      - name: Commit the generated report
+      - name: Collect the editorial queue
+        run: python3 -m rspheres.editorial
+      - name: Commit the generated reports
         shell: bash
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- reports/latest.json
+          git add -- reports/latest.json reports/editorial-queue.json
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Record RSpheres daily research $(date -u +%F)"
           git pull --rebase origin "$GITHUB_REF_NAME"
           git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
+      - name: Summarize source coverage
+        run: |
+          python3 - <<'PYTHON'
+          import json
+          import os
+          from pathlib import Path
+
+          queue = json.loads(Path("reports/editorial-queue.json").read_text())
+          gaps = queue["persistent_source_gaps"]
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as summary:
+              print("## RSpheres research review queue", file=summary)
+              print(f"{len(queue['candidates'])} unverified leads in reports/editorial-queue.json.", file=summary)
+              if queue["crossref_gaps"]:
+                  print("Crossref gaps: " + ", ".join(queue["crossref_gaps"]), file=summary)
+              if gaps:
+                  print("Persistent source gaps: " + ", ".join(gaps), file=summary)
+          if gaps:
+              print("::warning::One or more public sources remain unavailable across daily reports.")
+          if len([name for name in gaps if name.startswith("arXiv ")]) == 6:
+              raise SystemExit("All configured arXiv feeds remain unavailable.")
+          PYTHON
