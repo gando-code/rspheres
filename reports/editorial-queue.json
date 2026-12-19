@@ -1,9 +1,21 @@
 {
   "candidates": [
     {
+      "capabilities": [
+        "09"
+      ],
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "sources": [
+        "Crossref"
+      ],
+      "title": "Compact Radio-variable Active Galactic Nuclei in the X-Rays: Jet Activity without an X-Ray Binary-like Hard/Soft Dichotomy",
+      "url": "https://doi.org/10.3847/1538-4357/aec7da"
+    },
+    {
       "capabilities": [],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "sources": [
         "NASA ROSES"
       ],
@@ -13,7 +25,7 @@
     {
       "capabilities": [],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "sources": [
         "NASA ROSES"
       ],
@@ -23,7 +35,7 @@
     {
       "capabilities": [],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "sources": [
         "NASA ROSES"
       ],
@@ -33,7 +45,7 @@
     {
       "capabilities": [],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "sources": [
         "NASA ROSES"
       ],
@@ -43,7 +55,7 @@
     {
       "capabilities": [],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "sources": [
         "NASA ROSES"
       ],
@@ -53,7 +65,7 @@
     {
       "capabilities": [],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "sources": [
         "NASA ROSES"
       ],
@@ -63,7 +75,7 @@
     {
       "capabilities": [],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "sources": [
         "NASA ROSES"
       ],
@@ -76,7 +88,7 @@
         "02"
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "sources": [
         "Rubin releases"
       ],
@@ -89,7 +101,7 @@
         "08"
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "sources": [
         "Roman news"
       ],
@@ -102,7 +114,7 @@
         "08"
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "sources": [
         "Roman news"
       ],
@@ -115,7 +127,7 @@
         "08"
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "sources": [
         "Roman news"
       ],
@@ -128,7 +140,7 @@
         "02"
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "sources": [
         "ESA NEOCC"
       ],
@@ -141,7 +153,7 @@
         "02"
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "sources": [
         "ESA NEOCC"
       ],
@@ -154,7 +166,7 @@
         "02"
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "sources": [
         "ESA NEOCC"
       ],
@@ -166,7 +178,7 @@
         "09"
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "sources": [
         "Crossref"
       ],
@@ -178,7 +190,7 @@
         "09"
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "sources": [
         "Crossref"
       ],
@@ -190,7 +202,7 @@
         "08"
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "sources": [
         "Crossref"
       ],
@@ -202,7 +214,7 @@
         "09"
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "sources": [
         "Crossref"
       ],
@@ -215,7 +227,7 @@
         "02"
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "sources": [
         "MPC releases"
       ],
@@ -362,24 +374,14 @@
     }
   ],
   "classification": "unreviewed_research_leads",
-  "crossref_gaps": [
-    "02",
-    "03",
-    "04",
-    "05",
-    "06",
-    "07",
-    "08",
-    "09",
-    "10"
-  ],
-  "date_utc": "2026-12-18",
+  "crossref_gaps": [],
+  "date_utc": "2026-12-19",
   "last_editorial_note": "docs/research-updates/2026-12-17-comet-holdout-and-grb-episode-grouping.md",
   "persistent_source_gaps": [],
-  "report_sha256": "75a80fa8627fbfcb4a0979eeda7ced727c2bc8d4a05020f3cc5725f030849efe",
+  "report_sha256": "d735b3dcdbe1e9d4a99860ddbe4af2cd62e8bcd35bec97e1fac47328c2299f8e",
   "sources": {
     "ESA NEOCC": {
-      "sha256": "6b591d51208996f09f51e562c5991fd712d4fc763e3ff75cb42c48b66e7a6daa",
+      "sha256": "d42ba734065606e40a2bc5e95f953aee0d624e149323108eeca597e964cddc4b",
       "status": "checked",
       "url": "https://neo.ssa.esa.int/"
     },
@@ -389,47 +391,47 @@
       "url": "https://data.minorplanetcenter.net/"
     },
     "NASA ROSES": {
-      "sha256": "1b8235cd12b93edee9936545ed5f211297a2bb090037f3760ce859ac592c0a81",
+      "sha256": "3631291e1e98c08a7b4b197e16dbf60668f0a9b01f08a09f6177b9cb8c6759c2",
       "status": "checked",
       "url": "https://science.nasa.gov/roses/"
     },
     "Roman news": {
-      "sha256": "4afbecfa652d976f11e10d9096f74d079039e8da9aae98dd2b4be07920d0b6da",
+      "sha256": "87538db3f6b536e3f20020b6e06abed9db4f5765353c4c0c84eaf28c4e092a80",
       "status": "checked",
       "url": "https://roman-docs.stsci.edu/roman-news-hub"
     },
     "Rubin releases": {
-      "sha256": "1deaf6fe9cead3f6db7becbaa8d69ada380756cda51213f2c388b3573c6fe0bf",
+      "sha256": "aa5413a955321ad104142ee2ce6762fcbd709f4b9a0a60c5f94bf7beafd254f6",
       "status": "checked",
       "url": "https://rubinobs.org/for-scientists/data-products/recent-data-releases"
     },
     "arXiv astro-ph.CO": {
-      "sha256": "3ceafacc021d35d1c02e265b1f0bf3e9d8f9e6184c84b84f9c385f3408d0090f",
+      "sha256": "7d12c4abb3098c72f1dec75e41eb4d1ea6adc630030ff3b685c7b38d83a5d554",
       "status": "checked",
       "url": "https://rss.arxiv.org/rss/astro-ph.CO"
     },
     "arXiv astro-ph.EP": {
-      "sha256": "fbf08c9e37ad996dcf8c8fb897f921aba4aec3dd2cb0a685688297d9769f7e43",
+      "sha256": "0d3ab6ab7d6aebc93538d62e9567a29455b46e2a252287701bf4b5e162834362",
       "status": "checked",
       "url": "https://rss.arxiv.org/rss/astro-ph.EP"
     },
     "arXiv astro-ph.HE": {
-      "sha256": "4b028474f5837e249601bde0b6f8364994383bac3be2098c1c8abb003da3650e",
+      "sha256": "a39e738f5c6a823627aa0b172fd396b1f55f4575837df08255845d524d0c1881",
       "status": "checked",
       "url": "https://rss.arxiv.org/rss/astro-ph.HE"
     },
     "arXiv astro-ph.IM": {
-      "sha256": "894f1e4c6d4859ad7bdb335f5fd4354e4d4ef101eb08bae31e799ba7423df605",
+      "sha256": "6e8f076025d0a9b97a06b3643d28aa5ac579e562cfae196c4e7ada3cd8259dd3",
       "status": "checked",
       "url": "https://rss.arxiv.org/rss/astro-ph.IM"
     },
     "arXiv astro-ph.SR": {
-      "sha256": "431548355867f7253792bf5e4caf13d62595b23ef1e031d181797c39b1801cc7",
+      "sha256": "8ef3e4fc93c15ce5b278ec6863d34f3c8ad3cd0bdd4fc7feeac0a1b7e1979b8b",
       "status": "checked",
       "url": "https://rss.arxiv.org/rss/astro-ph.SR"
     },
     "arXiv gr-qc": {
-      "sha256": "581541f49fe8ff8a912ea26b60830377f1ce32aefe091430131826e529790fee",
+      "sha256": "643eedd265dbac03603036feb574ceb475284b43bc8d1d73e6dc071fba28ee74",
       "status": "checked",
       "url": "https://rss.arxiv.org/rss/gr-qc"
     }
