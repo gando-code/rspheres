@@ -2,10 +2,177 @@
   "candidates": [
     {
       "capabilities": [
+        "02"
+      ],
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "sources": [
+        "arXiv astro-ph.SR"
+      ],
+      "title": "The anatomy of the multipolar planetary nebula NGC 2440: a JWST/NIRCam imaging study",
+      "url": "https://arxiv.org/abs/2612.31214"
+    },
+    {
+      "capabilities": [
+        "08"
+      ],
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "sources": [
+        "arXiv astro-ph.HE"
+      ],
+      "title": "Impact of Individual Astrophysical Constraints on Bayesian Inference of Bosonic Dark Matter in Neutron Stars",
+      "url": "https://arxiv.org/abs/2612.31166"
+    },
+    {
+      "capabilities": [
+        "07",
+        "09"
+      ],
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "sources": [
+        "arXiv astro-ph.HE"
+      ],
+      "title": "Tidal disruption events as probes of supermassive black-hole binarity: the case of AT2018fyk",
+      "url": "https://arxiv.org/abs/2612.31160"
+    },
+    {
+      "capabilities": [
+        "04",
+        "07"
+      ],
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "sources": [
+        "arXiv astro-ph.IM",
+        "arXiv astro-ph.SR"
+      ],
+      "title": "The R-Matrix Method: Future Applications for Laboratory and Astrophysical Plasma Sources",
+      "url": "https://arxiv.org/abs/2612.31044"
+    },
+    {
+      "capabilities": [
+        "01"
+      ],
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "sources": [
+        "arXiv astro-ph.EP"
+      ],
+      "title": "Three Kreutz comet candidates in recent Parker Solar Probe/WISPR encounters",
+      "url": "https://arxiv.org/abs/2612.30821"
+    },
+    {
+      "capabilities": [
+        "09"
+      ],
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "sources": [
+        "arXiv astro-ph.HE"
+      ],
+      "title": "Prominent Flares from the Slowest Rotating X-ray Pulsar AX J1910.7$+$0917 Detected by XRISM/Xtend",
+      "url": "https://arxiv.org/abs/2612.30220"
+    },
+    {
+      "capabilities": [
+        "09"
+      ],
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "sources": [
+        "arXiv astro-ph.HE",
+        "arXiv astro-ph.IM",
+        "arXiv gr-qc"
+      ],
+      "title": "How LISA can guide telescopes before massive black holes merge",
+      "url": "https://arxiv.org/abs/2612.29942"
+    },
+    {
+      "capabilities": [
+        "07"
+      ],
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "sources": [
+        "arXiv astro-ph.HE",
+        "arXiv gr-qc"
+      ],
+      "title": "Ferrying stars to the black hole: disruptions, plunges and inspirals with Caronte",
+      "url": "https://arxiv.org/abs/2612.29508"
+    },
+    {
+      "capabilities": [
+        "05"
+      ],
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "sources": [
+        "arXiv astro-ph.HE"
+      ],
+      "title": "Circularization by Limit Cycle and Stream Destruction in Tidal Disruption Events",
+      "url": "https://arxiv.org/abs/2612.25652"
+    },
+    {
+      "capabilities": [
+        "01",
+        "03",
+        "05",
+        "07"
+      ],
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "sources": [
+        "arXiv astro-ph.EP"
+      ],
+      "title": "Stardust: small dust grain dynamics in debris discs",
+      "url": "https://arxiv.org/abs/2612.17879"
+    },
+    {
+      "capabilities": [
+        "07",
+        "09"
+      ],
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "sources": [
+        "arXiv astro-ph.HE",
+        "arXiv astro-ph.SR"
+      ],
+      "title": "The black hole impostor HD 96670 has a variable radio counterpart: evidence for colliding winds in a O + stripped helium star binary",
+      "url": "https://arxiv.org/abs/2612.04200"
+    },
+    {
+      "capabilities": [
+        "07"
+      ],
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "sources": [
+        "arXiv astro-ph.HE"
+      ],
+      "title": "A magnetically heated slim disc-corona model for tidal disruption events",
+      "url": "https://arxiv.org/abs/2611.02445"
+    },
+    {
+      "capabilities": [
+        "09"
+      ],
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "sources": [
+        "arXiv astro-ph.IM"
+      ],
+      "title": "Blind Line Search System: BLiSS",
+      "url": "https://arxiv.org/abs/2607.07783"
+    },
+    {
+      "capabilities": [
         "09"
       ],
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-21",
       "sources": [
         "Crossref"
       ],
@@ -15,7 +182,7 @@
     {
       "capabilities": [],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "sources": [
         "NASA ROSES"
       ],
@@ -25,7 +192,7 @@
     {
       "capabilities": [],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "sources": [
         "NASA ROSES"
       ],
@@ -35,7 +202,7 @@
     {
       "capabilities": [],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "sources": [
         "NASA ROSES"
       ],
@@ -45,7 +212,7 @@
     {
       "capabilities": [],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "sources": [
         "NASA ROSES"
       ],
@@ -55,7 +222,7 @@
     {
       "capabilities": [],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "sources": [
         "NASA ROSES"
       ],
@@ -65,7 +232,7 @@
     {
       "capabilities": [],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "sources": [
         "NASA ROSES"
       ],
@@ -75,7 +242,7 @@
     {
       "capabilities": [],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "sources": [
         "NASA ROSES"
       ],
@@ -88,7 +255,7 @@
         "02"
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "sources": [
         "Rubin releases"
       ],
@@ -101,7 +268,7 @@
         "08"
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "sources": [
         "Roman news"
       ],
@@ -114,7 +281,7 @@
         "08"
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "sources": [
         "Roman news"
       ],
@@ -127,7 +294,7 @@
         "08"
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "sources": [
         "Roman news"
       ],
@@ -140,7 +307,7 @@
         "02"
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "sources": [
         "ESA NEOCC"
       ],
@@ -153,7 +320,7 @@
         "02"
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "sources": [
         "ESA NEOCC"
       ],
@@ -166,7 +333,7 @@
         "02"
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "sources": [
         "ESA NEOCC"
       ],
@@ -190,7 +357,7 @@
         "09"
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-21",
       "sources": [
         "Crossref"
       ],
@@ -202,7 +369,7 @@
         "08"
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-21",
       "sources": [
         "Crossref"
       ],
@@ -214,7 +381,7 @@
         "09"
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-21",
       "sources": [
         "Crossref"
       ],
@@ -227,7 +394,7 @@
         "02"
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "sources": [
         "MPC releases"
       ],
@@ -340,7 +507,7 @@
         "09"
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "sources": [
         "arXiv astro-ph.HE"
       ],
@@ -374,24 +541,14 @@
     }
   ],
   "classification": "unreviewed_research_leads",
-  "crossref_gaps": [
-    "02",
-    "03",
-    "04",
-    "05",
-    "06",
-    "07",
-    "08",
-    "09",
-    "10"
-  ],
-  "date_utc": "2026-12-20",
+  "crossref_gaps": [],
+  "date_utc": "2026-12-21",
   "last_editorial_note": "docs/research-updates/2026-12-17-comet-holdout-and-grb-episode-grouping.md",
   "persistent_source_gaps": [],
-  "report_sha256": "4ee7c678c5889d504372ede62a8e1f186f720269d553b7b1006b9adc9154745a",
+  "report_sha256": "a5ab5e9b611432d6a79464f2d085a7dbe5e06bcaa943e63667e9927bb046a9b6",
   "sources": {
     "ESA NEOCC": {
-      "sha256": "2ed02bbdd2c23a7a78b9161ab0ba6c3d000d20751e254cecbe2ca6366cd1a890",
+      "sha256": "003fa7eaba761a72f64c6dba556a185a7173b6146adb42b49d7b902f1bcae5f2",
       "status": "checked",
       "url": "https://neo.ssa.esa.int/"
     },
@@ -401,47 +558,47 @@
       "url": "https://data.minorplanetcenter.net/"
     },
     "NASA ROSES": {
-      "sha256": "c00573e02d4f5c19cbc23d743de1521574eb226cfda7e82015481cc27c865207",
+      "sha256": "51892ecdfde32d055802de9fb7d6cccfb2fb9da8b25602684331ae2c791b4fcd",
       "status": "checked",
       "url": "https://science.nasa.gov/roses/"
     },
     "Roman news": {
-      "sha256": "3d9bff907253b73c4e186c88b3fde0e9c776229c403c56fcc28f0c91624b4baf",
+      "sha256": "9898646a8b63627a3d2bfb8d1c6d09ec9e63a19ebca470f188002b7853ebcd02",
       "status": "checked",
       "url": "https://roman-docs.stsci.edu/roman-news-hub"
     },
     "Rubin releases": {
-      "sha256": "f375395eb2c0bced2878b2731c47c8e9648685a74a959b4c368b370379d6d8a5",
+      "sha256": "05ad3eb0c7291794e46e37ca9346a02fa0bf21bab04cda31e709985d5e80f7d1",
       "status": "checked",
       "url": "https://rubinobs.org/for-scientists/data-products/recent-data-releases"
     },
     "arXiv astro-ph.CO": {
-      "sha256": "0bf9635bca2b4b32cf402d979acb549aef04205d2ad84d1303919d1e2954957f",
+      "sha256": "0814374c0e9cc3fac59909b6900a5c0a13e09feb19cd1c5591a5ac94fcc63e41",
       "status": "checked",
       "url": "https://rss.arxiv.org/rss/astro-ph.CO"
     },
     "arXiv astro-ph.EP": {
-      "sha256": "273ba11dff5d2a010787756a850ef54a56be7c6db8efac9b565f9ce34c8e0ff1",
+      "sha256": "e03c7ee5a5306794f1a95b8a247d14eac85287d544ddbc15c5fb1a9f3c666d48",
       "status": "checked",
       "url": "https://rss.arxiv.org/rss/astro-ph.EP"
     },
     "arXiv astro-ph.HE": {
-      "sha256": "f557723b053b30de4a01b49d3cc8c1453945335dfcaafacf4a7a66ad0ebe0c06",
+      "sha256": "0f0dc7859d655dbdb44397db665d41a0404e4b57094bbde2f29e2aa7ff015776",
       "status": "checked",
       "url": "https://rss.arxiv.org/rss/astro-ph.HE"
     },
     "arXiv astro-ph.IM": {
-      "sha256": "7e59baf48bf93035f351a8ad040d9d55319a1df4d8d256c5308ad5d837f8568c",
+      "sha256": "821821df3c80975f09765068e9ee46ca96959acfa34ba7a83a2e83097a60601b",
       "status": "checked",
       "url": "https://rss.arxiv.org/rss/astro-ph.IM"
     },
     "arXiv astro-ph.SR": {
-      "sha256": "7046acc062a65a8ab328555a25a7fda4e152e284fe78a3a92c3f363699a1d0ca",
+      "sha256": "2df1dd88e22ad37b8e398149d23a63986575a6f023e48ab6bc26f268fb033011",
       "status": "checked",
       "url": "https://rss.arxiv.org/rss/astro-ph.SR"
     },
     "arXiv gr-qc": {
-      "sha256": "0762c55a0eef791c35ccfdb51e1427aa77be6093ace3ee2cd8afc0aaef704df0",
+      "sha256": "f44b78f6b0bba074aec0d0d9e0e8c33719321ad77534f4683152a67c5df6b00d",
       "status": "checked",
       "url": "https://rss.arxiv.org/rss/gr-qc"
     }
