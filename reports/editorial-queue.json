@@ -2,6 +2,18 @@
   "candidates": [
     {
       "capabilities": [
+        "03"
+      ],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "sources": [
+        "Crossref"
+      ],
+      "title": "Evidence That Comet Delivery in Compact Planetary Systems Is Stellar-mass Independent",
+      "url": "https://doi.org/10.3847/1538-4357/aec922"
+    },
+    {
+      "capabilities": [
         "09"
       ],
       "first_seen": "2026-12-25",
@@ -904,7 +916,7 @@
         "09"
       ],
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-29",
       "sources": [
         "Crossref"
       ],
@@ -914,7 +926,7 @@
     {
       "capabilities": [],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-29",
       "sources": [
         "NASA ROSES"
       ],
@@ -924,7 +936,7 @@
     {
       "capabilities": [],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-29",
       "sources": [
         "NASA ROSES"
       ],
@@ -934,7 +946,7 @@
     {
       "capabilities": [],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-29",
       "sources": [
         "NASA ROSES"
       ],
@@ -944,7 +956,7 @@
     {
       "capabilities": [],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-29",
       "sources": [
         "NASA ROSES"
       ],
@@ -954,7 +966,7 @@
     {
       "capabilities": [],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-29",
       "sources": [
         "NASA ROSES"
       ],
@@ -964,7 +976,7 @@
     {
       "capabilities": [],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-29",
       "sources": [
         "NASA ROSES"
       ],
@@ -974,7 +986,7 @@
     {
       "capabilities": [],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-29",
       "sources": [
         "NASA ROSES"
       ],
@@ -987,7 +999,7 @@
         "02"
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-29",
       "sources": [
         "Rubin releases"
       ],
@@ -1000,7 +1012,7 @@
         "08"
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-29",
       "sources": [
         "Roman news"
       ],
@@ -1013,7 +1025,7 @@
         "08"
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-29",
       "sources": [
         "Roman news"
       ],
@@ -1026,7 +1038,7 @@
         "08"
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-29",
       "sources": [
         "Roman news"
       ],
@@ -1039,7 +1051,7 @@
         "02"
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-29",
       "sources": [
         "ESA NEOCC"
       ],
@@ -1052,7 +1064,7 @@
         "02"
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-29",
       "sources": [
         "ESA NEOCC"
       ],
@@ -1065,7 +1077,7 @@
         "02"
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-29",
       "sources": [
         "ESA NEOCC"
       ],
@@ -1101,7 +1113,7 @@
         "08"
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-29",
       "sources": [
         "Crossref"
       ],
@@ -1113,7 +1125,7 @@
         "09"
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-29",
       "sources": [
         "Crossref"
       ],
@@ -1126,7 +1138,7 @@
         "02"
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-29",
       "sources": [
         "MPC releases"
       ],
@@ -1274,13 +1286,13 @@
   ],
   "classification": "unreviewed_research_leads",
   "crossref_gaps": [],
-  "date_utc": "2026-12-27",
+  "date_utc": "2026-12-29",
   "last_editorial_note": "docs/research-updates/2026-12-17-comet-holdout-and-grb-episode-grouping.md",
   "persistent_source_gaps": [],
-  "report_sha256": "c40957bcd1b275b7d91a0dfa314ebb7348700b2151bea25db7eeb447cf0c5084",
+  "report_sha256": "1d857bc74575dd9245ddbc3f56442e4489977c8af0aaa24055ca4ff412686402",
   "sources": {
     "ESA NEOCC": {
-      "sha256": "84a9d08785ae1b4c67c44d51813639118e034e4e73a55f660b731b3898ae9490",
+      "sha256": "08b532336a5be3c25a04438aa75fd533a5145c7d7c296b4954b42dc5824049b5",
       "status": "checked",
       "url": "https://neo.ssa.esa.int/"
     },
@@ -1290,48 +1302,47 @@
       "url": "https://data.minorplanetcenter.net/"
     },
     "NASA ROSES": {
-      "sha256": "5dd187ab246abdc076eba08daf429136f45d24bfc6122479f59422745321a1e0",
+      "sha256": "7130a4807394a212284d112d6973f4afc493f54a5904e6cceecc97de42d2a5f8",
       "status": "checked",
       "url": "https://science.nasa.gov/roses/"
     },
     "Roman news": {
-      "reason": "RemoteDisconnected",
-      "status": "unavailable",
-      "unavailable_since": "2026-12-27",
+      "sha256": "14e3717897cc2620514fa7454b7e142aaae435fc478af4917a945612d8393745",
+      "status": "checked",
       "url": "https://roman-docs.stsci.edu/roman-news-hub"
     },
     "Rubin releases": {
-      "sha256": "49d3dc60e6bee7b898facd409ad2b7827f484b4ea08a1aa79534e5a87a00bc65",
+      "sha256": "47b17a987cddc04e24e7efac330af50b594b38daa18ce1f62d77d824e8a5eee0",
       "status": "checked",
       "url": "https://rubinobs.org/for-scientists/data-products/recent-data-releases"
     },
     "arXiv astro-ph.CO": {
-      "sha256": "0b39fe1349cdb3139cef955236fcb2e54a4c3dd678493ad767a9d3cd4acdcd80",
+      "sha256": "b11b291dc87799a618dba9c832207769556051ddfe0b6cab9ef5682eae5ca9d5",
       "status": "checked",
       "url": "https://rss.arxiv.org/rss/astro-ph.CO"
     },
     "arXiv astro-ph.EP": {
-      "sha256": "1009dce4e07fab19b4147fce1aaae20ca3a747e31eeae489e308380b33261d93",
+      "sha256": "9df5d095b383e0dd01cec6b56f1d2f16485af7871a3ea821cb58d9c15d500d80",
       "status": "checked",
       "url": "https://rss.arxiv.org/rss/astro-ph.EP"
     },
     "arXiv astro-ph.HE": {
-      "sha256": "b25e157383c931158ce23c17acbaf9d8fec9e227004266b85a59def68f093b24",
+      "sha256": "86caa1614ea84374aae3f6d57bf82b3644b52495c2759c56a12d0ce75beb8b9e",
       "status": "checked",
       "url": "https://rss.arxiv.org/rss/astro-ph.HE"
     },
     "arXiv astro-ph.IM": {
-      "sha256": "5a1e23ca43d1dca8d7cbdd16e152382c030f8e140ffc2806b94420f8646e3c2a",
+      "sha256": "2dc3bb6c45671c8b5bd8a15f8a7c4afb7cf1557bb810a8fbc77baceab65ae62a",
       "status": "checked",
       "url": "https://rss.arxiv.org/rss/astro-ph.IM"
     },
     "arXiv astro-ph.SR": {
-      "sha256": "41a8487210bad129c314c9cd3b4a8537ec17f56f55e19d89c7e83027e0f8bfa7",
+      "sha256": "012e37453674458a4d0889e488c664831caf0ed14dfaa054d9968ef1bee50dae",
       "status": "checked",
       "url": "https://rss.arxiv.org/rss/astro-ph.SR"
     },
     "arXiv gr-qc": {
-      "sha256": "8ec8dc677ed4504b775c1526cbbf8bb4a6e17ee68740161a417ad833d975941c",
+      "sha256": "7c3481c497e6d0a5776c27310465a2e1fcdddd057a47bd496c77574ee366f4ac",
       "status": "checked",
       "url": "https://rss.arxiv.org/rss/gr-qc"
     }
