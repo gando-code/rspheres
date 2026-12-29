@@ -86,14 +86,14 @@
         "candidates": [],
         "query": "sunward near Earth object interstellar asteroid detection infrared",
         "request": "https://api.crossref.org/works?query.bibliographic=sunward+near+Earth+object+interstellar+asteroid+detection+infrared&filter=from-pub-date%3A2026-11-29%2Cuntil-pub-date%3A2026-12-29&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
-        "response_sha256": "3e050f187536b872caf8caa28a6b1be4a8db3727eb0d2bbe9d449b47b3c5c00f",
+        "response_sha256": "e729d5c0ed00c11026ed8136bc712b3e83fb7e41a60e9bde0456a81ba8845365",
         "status": "no_matches_under_query"
       },
       "02": {
         "candidates": [],
         "query": "comet tidal fragmentation fragment train correlated orbital breakup",
         "request": "https://api.crossref.org/works?query.bibliographic=comet+tidal+fragmentation+fragment+train+correlated+orbital+breakup&filter=from-pub-date%3A2026-11-29%2Cuntil-pub-date%3A2026-12-29&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
-        "response_sha256": "6fb2463136c64355bd8a359e1c7f3d4c9a47ddb0b4a18ad22aa43d989aa414df",
+        "response_sha256": "14f6e17488c989ad25b9e6c581e400b01e56aa16f3074c3508c1bf76acf4ce60",
         "status": "no_matches_under_query"
       },
       "03": {
@@ -113,21 +113,21 @@
         ],
         "query": "stellar flyby Oort cloud comet injection passing stars galactic tide",
         "request": "https://api.crossref.org/works?query.bibliographic=stellar+flyby+Oort+cloud+comet+injection+passing+stars+galactic+tide&filter=from-pub-date%3A2026-11-29%2Cuntil-pub-date%3A2026-12-29&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
-        "response_sha256": "7207d618284e68be0bd172ea665030f3d47889ce203516aa045de9bae177dfa8",
+        "response_sha256": "042287b5393c5a429612f2f7b1d84c8da3a2327cd99bb748ce72d8bc442fd981",
         "status": "review_candidates"
       },
       "04": {
         "candidates": [],
         "query": "gamma ray burst supernova atmospheric ozone depletion recovery ionization",
         "request": "https://api.crossref.org/works?query.bibliographic=gamma+ray+burst+supernova+atmospheric+ozone+depletion+recovery+ionization&filter=from-pub-date%3A2026-11-29%2Cuntil-pub-date%3A2026-12-29&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
-        "response_sha256": "179b7a55dfc6e45aaf4e3d49ad39ecbcb1cdb7df26bdd46e2b8f003264078a3c",
+        "response_sha256": "a6e0eff9deae2bdd330f88595f58b30382f8fc6c29194e49438cf3ca491bea24",
         "status": "no_matches_under_query"
       },
       "05": {
         "candidates": [],
         "query": "exozodiacal dust planetesimal collisions debris extinction",
         "request": "https://api.crossref.org/works?query.bibliographic=exozodiacal+dust+planetesimal+collisions+debris+extinction&filter=from-pub-date%3A2026-11-29%2Cuntil-pub-date%3A2026-12-29&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
-        "response_sha256": "324caef139dca6c7f51a0794e3b8143d449729bc0c4802b99cb89a555c647fc4",
+        "response_sha256": "0e9f119f370f953d44c2a6f9e87d30025a37fb260d35b1d025c5a83f29f4836c",
         "status": "no_matches_under_query"
       },
       "06": {
@@ -147,14 +147,14 @@
         ],
         "query": "free floating binary planet microlensing planet exchange dynamical scattering",
         "request": "https://api.crossref.org/works?query.bibliographic=free+floating+binary+planet+microlensing+planet+exchange+dynamical+scattering&filter=from-pub-date%3A2026-11-29%2Cuntil-pub-date%3A2026-12-29&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
-        "response_sha256": "49ce25f33dcc65a732214824f10ffdaced9dede98c8f2b5d3c299dc4a2176a1a",
+        "response_sha256": "9397ede4c9451f416e62297b1327b91c75a243e7af130ab1bce18148148189d4",
         "status": "review_candidates"
       },
       "07": {
         "candidates": [],
         "query": "hypervelocity white dwarf main sequence stellar collision disruption",
         "request": "https://api.crossref.org/works?query.bibliographic=hypervelocity+white+dwarf+main+sequence+stellar+collision+disruption&filter=from-pub-date%3A2026-11-29%2Cuntil-pub-date%3A2026-12-29&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
-        "response_sha256": "68996bfead730696c878dbb15e2d9d0266e1f1d15c1812060025e8fd701d5de2",
+        "response_sha256": "805807f4ab1ee67d951f049ec0ac9bedda8d7695d56ead7a03d053ff0fe9aa44",
         "status": "no_matches_under_query"
       },
       "08": {
@@ -174,11 +174,23 @@
         ],
         "query": "extended dark matter object astrometric microlensing planetary ephemerides",
         "request": "https://api.crossref.org/works?query.bibliographic=extended+dark+matter+object+astrometric+microlensing+planetary+ephemerides&filter=from-pub-date%3A2026-11-29%2Cuntil-pub-date%3A2026-12-29&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
-        "response_sha256": "66e7e9d1876135d4d78099c81f53f53f04149897d407f0fd88d6e41f0c078f83",
+        "response_sha256": "c87b126eb6e11c87bb0cb5f17af66586e140c191290d77d6e5ee61848d038739",
         "status": "review_candidates"
       },
       "09": {
         "candidates": [
+          {
+            "doi": "10.1088/1538-3873/aec6d9",
+            "published_date_parts": [
+              [
+                2026,
+                12,
+                1
+              ]
+            ],
+            "title": "Archival X-Ray Observations of the Eclipsing Algol-type Binary TV Cassiopeiae",
+            "type": "journal-article"
+          },
           {
             "doi": "10.1093/mnras/stag2364",
             "published_date_parts": [
@@ -206,14 +218,14 @@
         ],
         "query": "ultraluminous X-ray binary precession beam hard X-ray accretion duty cycle",
         "request": "https://api.crossref.org/works?query.bibliographic=ultraluminous+X-ray+binary+precession+beam+hard+X-ray+accretion+duty+cycle&filter=from-pub-date%3A2026-11-29%2Cuntil-pub-date%3A2026-12-29&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
-        "response_sha256": "020ad2a8c2fe5922ca83d7999e27b6d855dc9e32953a1359267876343282e15a",
+        "response_sha256": "f368b1205db3ac0135016a51f45bfe070aaebd1f1ef174f2492293d503759bc2",
         "status": "review_candidates"
       },
       "10": {
         "candidates": [],
         "query": "ingoing null shell Vaidya trapped surface gravitational collapse",
         "request": "https://api.crossref.org/works?query.bibliographic=ingoing+null+shell+Vaidya+trapped+surface+gravitational+collapse&filter=from-pub-date%3A2026-11-29%2Cuntil-pub-date%3A2026-12-29&rows=15&select=DOI%2Ctitle%2Cpublished%2Ctype",
-        "response_sha256": "4ffd1298188f3ea786d66fec4e2193182e2b6c93e6fb1a6bfb75eb5111cff522",
+        "response_sha256": "74077dfb5d9d15fea6201d5809edb3ea46f4d8aa778ceb34289d885126e21be6",
         "status": "no_matches_under_query"
       }
     },

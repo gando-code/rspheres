@@ -1,6 +1,16 @@
 {
   "candidates": [
     {
+      "capabilities": [],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "sources": [
+        "NASA ROSES"
+      ],
+      "title": "2023 Astrophysics Probe",
+      "url": "https://science.nasa.gov/researchers/soma/2023-ap-probe/"
+    },
+    {
       "capabilities": [
         "03"
       ],
@@ -11,6 +21,181 @@
       ],
       "title": "Evidence That Comet Delivery in Compact Planetary Systems Is Stellar-mass Independent",
       "url": "https://doi.org/10.3847/1538-4357/aec922"
+    },
+    {
+      "capabilities": [
+        "09"
+      ],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "sources": [
+        "Crossref"
+      ],
+      "title": "Archival X-Ray Observations of the Eclipsing Algol-type Binary TV Cassiopeiae",
+      "url": "https://doi.org/10.1088/1538-3873/aec6d9"
+    },
+    {
+      "capabilities": [
+        "08"
+      ],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "sources": [
+        "arXiv astro-ph.HE",
+        "arXiv gr-qc"
+      ],
+      "title": "General relativistic effects on the orbit of S301 near Sgr A* and challenges in tests of black hole \"no-hair\" theorem",
+      "url": "https://arxiv.org/abs/2612.44841"
+    },
+    {
+      "capabilities": [
+        "06"
+      ],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "sources": [
+        "arXiv astro-ph.EP"
+      ],
+      "title": "Systematic KMTNet Planetary Anomaly Search. XIV. Complete Sample of 2022 Prime-Field Planets",
+      "url": "https://arxiv.org/abs/2612.44396"
+    },
+    {
+      "capabilities": [
+        "01"
+      ],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "sources": [
+        "arXiv astro-ph.EP"
+      ],
+      "title": "Jump Detection Can Redden Asteroid Colors in Roman Commissioning Images",
+      "url": "https://arxiv.org/abs/2612.44369"
+    },
+    {
+      "capabilities": [
+        "01"
+      ],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "sources": [
+        "arXiv astro-ph.EP",
+        "arXiv astro-ph.IM",
+        "arXiv gr-qc"
+      ],
+      "title": "Reconstructing Solar Gravity between Mars and Jupiter with Gaia DR4 Asteroid Orbits",
+      "url": "https://arxiv.org/abs/2612.43910"
+    },
+    {
+      "capabilities": [
+        "05"
+      ],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "sources": [
+        "arXiv astro-ph.SR"
+      ],
+      "title": "Magnitude-dependent Color Corrections for Gaia DR4 from LAMOST and DESI Spectroscopy",
+      "url": "https://arxiv.org/abs/2612.43667"
+    },
+    {
+      "capabilities": [
+        "01"
+      ],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "sources": [
+        "arXiv astro-ph.EP"
+      ],
+      "title": "Visible region spectral similarity of low-albedo Mars Trojan 1999 UJ7 to T-type asteroids and to the martian moons",
+      "url": "https://arxiv.org/abs/2612.43474"
+    },
+    {
+      "capabilities": [
+        "06"
+      ],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "sources": [
+        "arXiv astro-ph.EP",
+        "arXiv astro-ph.IM",
+        "arXiv astro-ph.SR"
+      ],
+      "title": "Ephsta: A pipeline for resolving blended stars in the era of Euclid and Roman follow-up microlensing observations",
+      "url": "https://arxiv.org/abs/2612.43052"
+    },
+    {
+      "capabilities": [
+        "09"
+      ],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "sources": [
+        "arXiv astro-ph.HE"
+      ],
+      "title": "Backward evolution: a method to infer natal kicks from isolated pulsars, double neutron stars and X-ray binaries",
+      "url": "https://arxiv.org/abs/2612.42903"
+    },
+    {
+      "capabilities": [
+        "04"
+      ],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "sources": [
+        "arXiv astro-ph.SR"
+      ],
+      "title": "Sgr S1: Evidence for the First Symbiotic Binary in the Sagittarius Dwarf Spheroidal Galaxy",
+      "url": "https://arxiv.org/abs/2612.42071"
+    },
+    {
+      "capabilities": [
+        "01",
+        "05"
+      ],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "sources": [
+        "arXiv astro-ph.SR"
+      ],
+      "title": "Atlas of confirmed Planetary Nebula from the Nancy Grace Roman Space Telescope Public Data",
+      "url": "https://arxiv.org/abs/2612.41957"
+    },
+    {
+      "capabilities": [
+        "04"
+      ],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "sources": [
+        "arXiv astro-ph.SR"
+      ],
+      "title": "Modeling solar energetic neutral atoms in near-Earth space",
+      "url": "https://arxiv.org/abs/2612.41510"
+    },
+    {
+      "capabilities": [
+        "05"
+      ],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "sources": [
+        "arXiv astro-ph.EP"
+      ],
+      "title": "Giant impact between viscoelastic Theia and low-viscosity proto-Earth: Origin of lunar isotopic crisis",
+      "url": "https://arxiv.org/abs/2606.20398"
+    },
+    {
+      "capabilities": [
+        "05"
+      ],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "sources": [
+        "arXiv astro-ph.EP",
+        "arXiv astro-ph.IM"
+      ],
+      "title": "A simplified engineering algorithm for collision risk assessment and classification of LEO satellites",
+      "url": "https://arxiv.org/abs/2606.17947"
     },
     {
       "capabilities": [
@@ -53,7 +238,7 @@
         "05"
       ],
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-29",
       "sources": [
         "arXiv astro-ph.EP"
       ],
@@ -1289,10 +1474,10 @@
   "date_utc": "2026-12-29",
   "last_editorial_note": "docs/research-updates/2026-12-17-comet-holdout-and-grb-episode-grouping.md",
   "persistent_source_gaps": [],
-  "report_sha256": "1d857bc74575dd9245ddbc3f56442e4489977c8af0aaa24055ca4ff412686402",
+  "report_sha256": "a1897de33b963d95fb72cf4987a6e45f7e2c2eb7a0aeb616b2086ee0c80fb382",
   "sources": {
     "ESA NEOCC": {
-      "sha256": "08b532336a5be3c25a04438aa75fd533a5145c7d7c296b4954b42dc5824049b5",
+      "sha256": "e5fd8c7751ecb0ca03541a6e03ed54e6efdf7e159ba2299c52908bcbdc425d89",
       "status": "checked",
       "url": "https://neo.ssa.esa.int/"
     },
@@ -1302,47 +1487,47 @@
       "url": "https://data.minorplanetcenter.net/"
     },
     "NASA ROSES": {
-      "sha256": "7130a4807394a212284d112d6973f4afc493f54a5904e6cceecc97de42d2a5f8",
+      "sha256": "969df82ae5f3b8104fb528647e6be106c6c1b6066bb20ac27cee9c6cd39ba179",
       "status": "checked",
       "url": "https://science.nasa.gov/roses/"
     },
     "Roman news": {
-      "sha256": "14e3717897cc2620514fa7454b7e142aaae435fc478af4917a945612d8393745",
+      "sha256": "1f148c253c4aa504d53b1e63517bf3cb1337ebdd3ffe76e4f57dc09366d12ca7",
       "status": "checked",
       "url": "https://roman-docs.stsci.edu/roman-news-hub"
     },
     "Rubin releases": {
-      "sha256": "47b17a987cddc04e24e7efac330af50b594b38daa18ce1f62d77d824e8a5eee0",
+      "sha256": "07f7c0585f34903de3905a5b27a4f70b375a1e5a455f5d7f318a21160b22f44d",
       "status": "checked",
       "url": "https://rubinobs.org/for-scientists/data-products/recent-data-releases"
     },
     "arXiv astro-ph.CO": {
-      "sha256": "b11b291dc87799a618dba9c832207769556051ddfe0b6cab9ef5682eae5ca9d5",
+      "sha256": "04ce339c6299982dfbdcc1f7cdaab9b0867ceabed1fe312c98b5bece6c468270",
       "status": "checked",
       "url": "https://rss.arxiv.org/rss/astro-ph.CO"
     },
     "arXiv astro-ph.EP": {
-      "sha256": "9df5d095b383e0dd01cec6b56f1d2f16485af7871a3ea821cb58d9c15d500d80",
+      "sha256": "c549300377322c041a6c4662b751e7ddeccc5d2ee488315a71e0e351780da2f0",
       "status": "checked",
       "url": "https://rss.arxiv.org/rss/astro-ph.EP"
     },
     "arXiv astro-ph.HE": {
-      "sha256": "86caa1614ea84374aae3f6d57bf82b3644b52495c2759c56a12d0ce75beb8b9e",
+      "sha256": "04130b62bc4d185866e22e240a487506a6194d178e3bf2c49476042563a5dd03",
       "status": "checked",
       "url": "https://rss.arxiv.org/rss/astro-ph.HE"
     },
     "arXiv astro-ph.IM": {
-      "sha256": "2dc3bb6c45671c8b5bd8a15f8a7c4afb7cf1557bb810a8fbc77baceab65ae62a",
+      "sha256": "827a9d14cacde320221b0877437d9e28640c3f96f74c9e19257c7ceb860e81fd",
       "status": "checked",
       "url": "https://rss.arxiv.org/rss/astro-ph.IM"
     },
     "arXiv astro-ph.SR": {
-      "sha256": "012e37453674458a4d0889e488c664831caf0ed14dfaa054d9968ef1bee50dae",
+      "sha256": "eb4e2c2b4dd28e7ba899f73336d062a0e573ad18e6a5b6b4716e35849129b457",
       "status": "checked",
       "url": "https://rss.arxiv.org/rss/astro-ph.SR"
     },
     "arXiv gr-qc": {
-      "sha256": "7c3481c497e6d0a5776c27310465a2e1fcdddd057a47bd496c77574ee366f4ac",
+      "sha256": "c487de6c491270f29ea368e6ec13a9833171e0d02533c50a9d403f29559d0be9",
       "status": "checked",
       "url": "https://rss.arxiv.org/rss/gr-qc"
     }
