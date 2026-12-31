@@ -2,6 +2,272 @@
   "candidates": [
     {
       "capabilities": [
+        "05"
+      ],
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "sources": [
+        "arXiv astro-ph.CO"
+      ],
+      "title": "A Laplace-Transform Formulation of Galaxy Dust Attenuation: Closed-Form Star-Dust Geometry Effects for Fast SED Modeling and Inference",
+      "url": "https://arxiv.org/abs/2612.49034"
+    },
+    {
+      "capabilities": [
+        "01"
+      ],
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "sources": [
+        "arXiv astro-ph.HE"
+      ],
+      "title": "Preliminary VERITAS Investigation of Energy-Dependent Morphology in the CTA 1 Pulsar Wind Nebula",
+      "url": "https://arxiv.org/abs/2612.49019"
+    },
+    {
+      "capabilities": [
+        "01",
+        "03"
+      ],
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "sources": [
+        "arXiv astro-ph.EP",
+        "arXiv astro-ph.SR"
+      ],
+      "title": "White dwarf pollution in open clusters: Comet injection driven by cluster tides in the Hyades",
+      "url": "https://arxiv.org/abs/2612.48788"
+    },
+    {
+      "capabilities": [
+        "01",
+        "09"
+      ],
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "sources": [
+        "arXiv astro-ph.HE",
+        "arXiv astro-ph.SR"
+      ],
+      "title": "Orbital orientation and black hole mass of Cygnus X-1 with Gaia DR4 and VLBA",
+      "url": "https://arxiv.org/abs/2612.48759"
+    },
+    {
+      "capabilities": [
+        "01",
+        "05"
+      ],
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "sources": [
+        "arXiv astro-ph.SR"
+      ],
+      "title": "Colors and Optical Luminosities of Cataclysmic Variables with Negative Superhumps in Gaia DR4",
+      "url": "https://arxiv.org/abs/2612.48591"
+    },
+    {
+      "capabilities": [
+        "03"
+      ],
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "sources": [
+        "arXiv astro-ph.EP",
+        "arXiv astro-ph.HE",
+        "arXiv astro-ph.IM",
+        "arXiv astro-ph.SR"
+      ],
+      "title": "New Analysis of the Guest Star 185 CE: (Super)nova or Comet?",
+      "url": "https://arxiv.org/abs/2612.48505"
+    },
+    {
+      "capabilities": [
+        "03",
+        "07"
+      ],
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "sources": [
+        "arXiv astro-ph.EP"
+      ],
+      "title": "JWST/MIRI constraints on the nucleus of interstellar comet 3I/ATLAS and the interstellar object size distribution",
+      "url": "https://arxiv.org/abs/2612.48202"
+    },
+    {
+      "capabilities": [
+        "08"
+      ],
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "sources": [
+        "arXiv astro-ph.CO"
+      ],
+      "title": "Galactic microlensing constraints on extended dark objects",
+      "url": "https://arxiv.org/abs/2612.48078"
+    },
+    {
+      "capabilities": [
+        "01"
+      ],
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "sources": [
+        "arXiv astro-ph.HE",
+        "arXiv astro-ph.IM"
+      ],
+      "title": "Deep learning detection of gamma-ray sources in Fermi-LAT data",
+      "url": "https://arxiv.org/abs/2612.48069"
+    },
+    {
+      "capabilities": [
+        "01"
+      ],
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "sources": [
+        "arXiv astro-ph.HE"
+      ],
+      "title": "Impact of interstellar emission model on Fermi-LAT unassociated sources",
+      "url": "https://arxiv.org/abs/2612.48029"
+    },
+    {
+      "capabilities": [
+        "05"
+      ],
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "sources": [
+        "arXiv astro-ph.CO"
+      ],
+      "title": "Can residual extinction explain the SH0ES--Planck discrepancy?",
+      "url": "https://arxiv.org/abs/2612.48000"
+    },
+    {
+      "capabilities": [
+        "01"
+      ],
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "sources": [
+        "arXiv astro-ph.EP",
+        "arXiv astro-ph.IM"
+      ],
+      "title": "Trans-Neptunian Objects in Crowded Galactic Bulge Images: a Shift-and-Stack Search of Archival DECam Time-Domain Data",
+      "url": "https://arxiv.org/abs/2612.47732"
+    },
+    {
+      "capabilities": [
+        "09"
+      ],
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "sources": [
+        "arXiv astro-ph.SR"
+      ],
+      "title": "Modelling the formation and evolution of AM CVn binaries with various magnetic braking prescriptions",
+      "url": "https://arxiv.org/abs/2612.47535"
+    },
+    {
+      "capabilities": [
+        "01"
+      ],
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "sources": [
+        "arXiv astro-ph.HE"
+      ],
+      "title": "The nearest black hole in interstellar gas of measured density",
+      "url": "https://arxiv.org/abs/2612.47442"
+    },
+    {
+      "capabilities": [
+        "01"
+      ],
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "sources": [
+        "arXiv astro-ph.EP",
+        "arXiv astro-ph.IM"
+      ],
+      "title": "An Open-Source Transit Search of 6,667 M and K Dwarfs in TESS Sectors 85--86 and the Sub-Neptune Candidate TIC 65575657",
+      "url": "https://arxiv.org/abs/2612.47433"
+    },
+    {
+      "capabilities": [
+        "01"
+      ],
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "sources": [
+        "arXiv astro-ph.EP",
+        "arXiv gr-qc"
+      ],
+      "title": "Linear stability of triangular relative equilibria under arbitrary central forces",
+      "url": "https://arxiv.org/abs/2612.47377"
+    },
+    {
+      "capabilities": [
+        "08"
+      ],
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "sources": [
+        "arXiv astro-ph.HE"
+      ],
+      "title": "Effects of Bosonic Dark Matter on the Structural Properties of Quark Stars",
+      "url": "https://arxiv.org/abs/2612.47283"
+    },
+    {
+      "capabilities": [
+        "07"
+      ],
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "sources": [
+        "arXiv astro-ph.HE"
+      ],
+      "title": "Prompt Jet Launching and a Delayed Thermal Disk in a Tidal Disruption Event for Prolonged Activity GRB 220706A",
+      "url": "https://arxiv.org/abs/2610.31484"
+    },
+    {
+      "capabilities": [
+        "06"
+      ],
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "sources": [
+        "arXiv astro-ph.IM"
+      ],
+      "title": "Bridging the gap between stars and planets",
+      "url": "https://arxiv.org/abs/2610.22246"
+    },
+    {
+      "capabilities": [
+        "05"
+      ],
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "sources": [
+        "arXiv astro-ph.EP",
+        "arXiv astro-ph.SR"
+      ],
+      "title": "Conspicuous Gas, Cryptic Dust: Spectroscopy and Chromaticity of Complex Periodic Variables",
+      "url": "https://arxiv.org/abs/2609.00136"
+    },
+    {
+      "capabilities": [
+        "01"
+      ],
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "sources": [
+        "arXiv astro-ph.IM"
+      ],
+      "title": "Closing the technosignature gap: Path dependence, field capacity, and the anticipatory governance of SETI",
+      "url": "https://arxiv.org/abs/2507.17790"
+    },
+    {
+      "capabilities": [
         "01"
       ],
       "first_seen": "2026-12-30",
@@ -1272,7 +1538,7 @@
     {
       "capabilities": [],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "sources": [
         "NASA ROSES"
       ],
@@ -1282,7 +1548,7 @@
     {
       "capabilities": [],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "sources": [
         "NASA ROSES"
       ],
@@ -1292,7 +1558,7 @@
     {
       "capabilities": [],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "sources": [
         "NASA ROSES"
       ],
@@ -1302,7 +1568,7 @@
     {
       "capabilities": [],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "sources": [
         "NASA ROSES"
       ],
@@ -1312,7 +1578,7 @@
     {
       "capabilities": [],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "sources": [
         "NASA ROSES"
       ],
@@ -1322,7 +1588,7 @@
     {
       "capabilities": [],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "sources": [
         "NASA ROSES"
       ],
@@ -1332,7 +1598,7 @@
     {
       "capabilities": [],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "sources": [
         "NASA ROSES"
       ],
@@ -1345,7 +1611,7 @@
         "02"
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "sources": [
         "Rubin releases"
       ],
@@ -1358,7 +1624,7 @@
         "08"
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "sources": [
         "Roman news"
       ],
@@ -1371,7 +1637,7 @@
         "08"
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "sources": [
         "Roman news"
       ],
@@ -1384,7 +1650,7 @@
         "08"
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "sources": [
         "Roman news"
       ],
@@ -1397,7 +1663,7 @@
         "02"
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "sources": [
         "ESA NEOCC"
       ],
@@ -1410,7 +1676,7 @@
         "02"
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "sources": [
         "ESA NEOCC"
       ],
@@ -1423,7 +1689,7 @@
         "02"
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "sources": [
         "ESA NEOCC"
       ],
@@ -1484,7 +1750,7 @@
         "02"
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "sources": [
         "MPC releases"
       ],
@@ -1631,14 +1897,24 @@
     }
   ],
   "classification": "unreviewed_research_leads",
-  "crossref_gaps": [],
-  "date_utc": "2026-12-30",
+  "crossref_gaps": [
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10"
+  ],
+  "date_utc": "2026-12-31",
   "last_editorial_note": "docs/research-updates/2026-12-17-comet-holdout-and-grb-episode-grouping.md",
   "persistent_source_gaps": [],
-  "report_sha256": "ffa34d9c3fa942deb1c052e3215bfc100c0e0f1e2809a57812e0ead8b9a3aff8",
+  "report_sha256": "c344f616727ea2ec0ffade2175be3a97adc7b7e08a6568891d1efadd7034e85b",
   "sources": {
     "ESA NEOCC": {
-      "sha256": "fc21ef256e8993127cb095012b001e8f52dcb97f8e3c1608b5ac3aa9cd402be5",
+      "sha256": "c853df5c514b2624f4a976b61a8de740aa4afba708bcd7b35f2252f67c5af92d",
       "status": "checked",
       "url": "https://neo.ssa.esa.int/"
     },
@@ -1648,47 +1924,47 @@
       "url": "https://data.minorplanetcenter.net/"
     },
     "NASA ROSES": {
-      "sha256": "c23ef23b1772b8ff20477d8c731910913e6e61177accd30fd88f6fc7ba81bc0c",
+      "sha256": "62f8d4de6fb356e3b56f3e8570400049b59ce06277c797790a0e1017a3095e03",
       "status": "checked",
       "url": "https://science.nasa.gov/roses/"
     },
     "Roman news": {
-      "sha256": "680113def21202ebf22162e8f81838939b1d446b76d18c5a9a0ea470c1d9435d",
+      "sha256": "c31d6ec9ba83e2c01c94207081c53b047f74fcd616cdc729b4c60a9a52519452",
       "status": "checked",
       "url": "https://roman-docs.stsci.edu/roman-news-hub"
     },
     "Rubin releases": {
-      "sha256": "b5493b80ce7b5bd2c03a27169aa7e995e7db0b9d69146f0c7b534d861c805b81",
+      "sha256": "4bf7e5ff24d14345ba6c6ae3d5565274a3c26064b0b4d1603df31b38e5c5d202",
       "status": "checked",
       "url": "https://rubinobs.org/for-scientists/data-products/recent-data-releases"
     },
     "arXiv astro-ph.CO": {
-      "sha256": "3aeb8d39e3f846a06d15d4f42692f935d7d6aa611124dd9ac7d3b46304c6c12e",
+      "sha256": "14080e8d93757f10131999f07a68fa7653183a88cdc059809833f2619829e2f5",
       "status": "checked",
       "url": "https://rss.arxiv.org/rss/astro-ph.CO"
     },
     "arXiv astro-ph.EP": {
-      "sha256": "edfb5340604ee528090b34091cb0a0a6a01ba1ca29f067ad66f886a12045ad95",
+      "sha256": "e6b5cfce402970ddebb7c77c65ea5ca494919738c0571bc2c1ed887bd5c80f4f",
       "status": "checked",
       "url": "https://rss.arxiv.org/rss/astro-ph.EP"
     },
     "arXiv astro-ph.HE": {
-      "sha256": "4a34a52da95736e950be1c1be0cebb8d6fb127554d8e88e23dd1dd6c62683cb5",
+      "sha256": "095cb24709a7ab0633f3411cb953f5e9d7e865f309aff0a8d141e8b7f0feffa4",
       "status": "checked",
       "url": "https://rss.arxiv.org/rss/astro-ph.HE"
     },
     "arXiv astro-ph.IM": {
-      "sha256": "3e9bc6fb35206fd72cae5dd676534d20e3ca1d7db34e635ea47c022f45601b0b",
+      "sha256": "bc1b23a464c1ddc8a54b43a81381b497b3f14c929e3ab96858c06ffa5edb10e5",
       "status": "checked",
       "url": "https://rss.arxiv.org/rss/astro-ph.IM"
     },
     "arXiv astro-ph.SR": {
-      "sha256": "5420b72283f95c895f1a9d5b950059b5526a31f19b18e309b6427ee27f17d055",
+      "sha256": "f8a5174624791ffd859512bbecd0da4a1d4c03529b6cbdb520b9ee32207dfcc1",
       "status": "checked",
       "url": "https://rss.arxiv.org/rss/astro-ph.SR"
     },
     "arXiv gr-qc": {
-      "sha256": "07eaf84b9a2fd1b30b632e0c5e4d039aeae07cc5a126ff8597422402881161c2",
+      "sha256": "890dda033d2c9328e05d2addde74c53d2ad61488fd3c9ed4111bdf0382d13fca",
       "status": "checked",
       "url": "https://rss.arxiv.org/rss/gr-qc"
     }
